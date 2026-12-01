@@ -113,6 +113,7 @@ em{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:450;
 .top .lk>div{position:relative}.top .lk span{transition:opacity .35s ease,transform .35s ease}.top .lk .alt{position:absolute;left:0;bottom:0;white-space:nowrap;opacity:0;transform:translateY(4px)}
 .mini .top .lk span:not(.alt){opacity:0;transform:translateY(-4px)}.mini .top .lk .alt{opacity:1;transform:none}
 @media(max-width:400px){.tar{grid-template-columns:1fr}}
+.lk2{display:flex;min-width:0}.lk2>div{min-width:0}.lk2 b{font-size:13.5px;letter-spacing:.06em}.lk2 .sub{width:auto;max-width:calc(100vw - 96px);font-size:12px;font-weight:450;letter-spacing:0;color:var(--mut);text-transform:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}.mini .top .lk2 span.sub{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -210,7 +211,7 @@ const FULL=()=>{if(!contact())return'#';const n=ME&&ME.n?ME.n:'',k=TR()?stepsDon
  const t='Здравствуйте!'+(n?' Это '+n+'.':'')+' Хочу полный доступ к программе «Метаболическая грамотность».'+(TR()?' Пробный доступ: пройдено шагов '+k+' из '+STEPS.length+'.':'');
  return contact()+(contact().includes('?')?'&':'?')+'text='+encodeURIComponent(t)};
 const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?b:c;
-function topbar(){return `<div class="top"><div class="box"><a href="#/" aria-label="На главную кабинета" style="display:flex">${AUTH().replace('ЗДОРОВЬЕ</span>','ЗДОРОВЬЕ</span><span class="alt" aria-hidden="true">ПРОГРАММА «МЕТАБОЛИЧЕСКАЯ ГРАМОТНОСТЬ»</span>')}</a></div></div>`}
+function topbar(l){const sub=l?label(l.id)+' · '+esc((l.a?l.a+' ':'')+l.b):'Кабинет участника';return `<div class="top"><div class="box"><a href="#/" aria-label="На главную кабинета" class="lk lk2"><img src="avatar.png" alt=""><div><b>МЕТАБОЛИЧЕСКАЯ ГРАМОТНОСТЬ</b><span class="sub">${sub}</span></div></a></div></div>`}
 function nextLecture(){let last=null;try{last=localStorage.getItem(LASTK)}catch(e){}const ll=L().find(x=>x.id===last);if(ll&&!isDone(ll))return ll;return LEC().find(l=>!isDone(l))||L().find(l=>!isDone(l))}
 /* ---------- пробный доступ: маршрут на 24 часа ---------- */
 const STEPS=[
@@ -305,7 +306,7 @@ function lecture(l){
  const tabM=(l.slides?`<div class="mat"><h3>Слайды лекции</h3><p>Все слайды со схемами и цифрами, ${l.id.startsWith('B')?'бонуса':'лекции'} в одном PDF. Удобно листать рядом с видео.</p><div class="acts"><a class="btn" href="#" role="button" data-f="${esc(l.slides)}">Открыть слайды</a></div></div>`:'')+`<div class="mat"><h3>Конспект лекции</h3><p>Главные мысли, схема, цифры и источники.</p><div class="acts"><a class="btn" href="#" role="button" data-f="${esc(l.konspekt)}">Открыть конспект</a></div></div>`+ex.map(m=>`<div class="mat"><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p><div class="acts">${m.html?`<a class="btn s" href="#" role="button" data-f="${esc(m.html)}">${esc(m.html_t)}</a>`:''}<a class="btn s" href="#" role="button" data-f="${esc(m.pdf)}">PDF</a></div></div>`).join('');
  const tabT=`<p class="mut" style="margin:10px 0 4px">Что сделать на этой неделе. Отмечайте выполненное.</p>`+l.todo.map((t,i)=>`<button class="row todo ${p.todo[i]?'on':''}" data-d="${i}" aria-pressed="${!!p.todo[i]}"><span class="chk ${p.todo[i]?'on':''}" aria-hidden="true">${p.todo[i]?'✓':''}</span><span class="t"><b>${esc(t)}</b><span>${esc(l.todo_p[i]||'')}</span></span></button>`).join('');
  const dn=isDone(l);
- $('#app').innerHTML=topbar()+`<div class="box"><a class="back" href="#/">← Все лекции</a>
+ $('#app').innerHTML=topbar(l)+`<div class="box"><a class="back" href="#/">← Все лекции</a>
   <div class="vid">${src&&/drive\.google\.com/.test(src)&&matchMedia('(max-width:760px),(pointer:coarse)').matches?`<button class="vplay" data-vsrc="${esc(src)}" aria-label="Смотреть видео: ${label(l.id).toLowerCase()}"><span><i></i><b>Смотреть лекцию</b><small>${l.min} мин · откроется на весь экран</small></span></button>`:src?`<iframe src="${esc(src)}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="${label(l.id)}"></iframe>`:`<div class="ph"><div><b>Запись появится здесь</b><span>Пока можно прочитать конспект лекции</span><a class="btn w" href="#" role="button" data-f="${esc(l.konspekt)}">Открыть конспект</a></div></div>`}</div>
   <div class="kick" style="margin-top:18px">${label(l.id).toLowerCase()} · ${l.min} мин</div><h2>${ttl(l)}</h2>
   <div class="tabs" role="tablist" style="top:72px"><button role="tab" aria-selected="${LT==='c'}" data-lt="c" class="${LT==='c'?'on':''}">Главы</button><button role="tab" aria-selected="${LT==='m'}" data-lt="m" class="${LT==='m'?'on':''}">Материалы</button><button role="tab" aria-selected="${LT==='t'}" data-lt="t" class="${LT==='t'?'on':''}">Задание</button></div>
@@ -321,7 +322,7 @@ function lecture(l){
  $('#fin').onclick=()=>{p.done=true;save();if(nx){try{localStorage.setItem(LASTK,nx.id)}catch(e){}}location.hash=nx?'#/l/'+nx.id:'#/'};
  const u=$('#undo');if(u)u.onclick=()=>{p.done=false;p.ch=[];save();keep('#fin')};
 }
-function fitLock(){document.querySelectorAll('.lk').forEach(g=>{const a=g.querySelector('b'),b=g.querySelector('span');if(!a||!b||!g.offsetParent)return;a.style.fontSize='';a.style.letterSpacing='';const lb=parseFloat(getComputedStyle(b).letterSpacing)||0,t=b.getBoundingClientRect().width-lb;let fs=parseFloat(getComputedStyle(a).fontSize),ls=Math.max(.6,fs*.06);for(let i=0;i<5;i++){a.style.letterSpacing=ls+'px';a.style.fontSize=fs+'px';const w=a.getBoundingClientRect().width-ls;fs=fs*t/w;ls=Math.max(.6,fs*.06)}a.style.fontSize=fs+'px';a.style.letterSpacing=ls+'px';a.style.marginRight=(-ls)+'px'})}
+function fitLock(){document.querySelectorAll('.lk:not(.lk2)').forEach(g=>{const a=g.querySelector('b'),b=g.querySelector('span');if(!a||!b||!g.offsetParent)return;a.style.fontSize='';a.style.letterSpacing='';const lb=parseFloat(getComputedStyle(b).letterSpacing)||0,t=b.getBoundingClientRect().width-lb;let fs=parseFloat(getComputedStyle(a).fontSize),ls=Math.max(.6,fs*.06);for(let i=0;i<5;i++){a.style.letterSpacing=ls+'px';a.style.fontSize=fs+'px';const w=a.getBoundingClientRect().width-ls;fs=fs*t/w;ls=Math.max(.6,fs*.06)}a.style.fontSize=fs+'px';a.style.letterSpacing=ls+'px';a.style.marginRight=(-ls)+'px'})}
 let MINI=false;addEventListener('scroll',()=>{const m=scrollY>24;if(m!==MINI){MINI=m;document.documentElement.classList.toggle('mini',m)}},{passive:true});
 new MutationObserver(()=>fitLock()).observe(document.getElementById('app'),{childList:true});
 if(document.fonts){document.fonts.load('600 16px Geologica').then(fitLock);document.fonts.ready.then(fitLock);document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',fitLock)}
