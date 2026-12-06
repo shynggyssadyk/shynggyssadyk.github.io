@@ -440,6 +440,22 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 .nav{display:none!important}section{scroll-margin-top:12px}
 /* white background 28.11.2026 at the owner's request */
 :root{--bg:#fff;--bg2:#F4F6F7}.hero{background:#fff}
+/* МГ style 06.12.2026 at the owner's request: palette, hero and CTA of /gramotnost/ */
+:root{--bg:#F4F8F7;--bg2:#EAF2F1;--ink:#13285B;--ink2:#4A587A;--mute:#5F7175;--mute2:#5F7175;--tk:#14808A;--tt:#14808A;--teal:#2BB3AE;--tsoft:#DDF1EF;--line:#E1EAE9;--ctl:#C9DAD8}
+.hero{background:radial-gradient(520px 420px at 80% 30%,rgba(124,201,191,.55),transparent 70%),linear-gradient(160deg,#0B5F69 0%,#178C93 52%,#5DB8B0 100%);color:#fff;padding:22px 0 34px}
+.hero .lock b{color:#fff}.hero .lock small{color:#CFF1EC}
+.hero .chip{margin:30px 0 18px;background:rgba(255,255,255,.18);border:0;color:#fff}.hero .chip i{background:#F2B33D}
+.hero h1{color:#fff;font-weight:500}.hero h1 em.s{color:#fff}
+.hero .lead{color:#E9F7F5;font-size:19px;line-height:1.4}
+.hero .cta small{color:#CFF1EC}
+.hero .facts{border:1px solid rgba(255,255,255,.35);border-radius:22px;background:rgba(255,255,255,.14);padding:4px 16px;margin-top:26px}
+.hero .facts>div{color:#DDF3F0}.hero .facts>div+div{border-left-color:rgba(255,255,255,.28)}
+.hero .facts b{color:#fff;font:500 24px/1.15 Geologica,sans-serif;letter-spacing:-.02em}
+.btn{box-shadow:none}
+.cta .btn{justify-content:space-between;padding:0 8px 0 26px}
+.cta .btn::after{content:"";flex:none;width:40px;height:40px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2313285B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 7l5 5-5 5'/%3E%3C/svg%3E") center/18px no-repeat}
+.pc{background:#13285B}
+strong,.card strong{background:linear-gradient(transparent 58%,#CDEEEA 58%)}
 </style>
 </head>
 <body>
@@ -476,7 +492,6 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 
 <header class="hero" id="top"><div class="w">
   <a class="lock" href="#top" aria-label="Шынгыс Садык · Метаболическое здоровье"><img src="img/logo.webp" alt="" width="44" height="44"><span><b>Шынгыс Садык</b><small>Метаболическое здоровье</small></span></a>
-  <div class="hph"><video id="heroVid" muted loop playsinline preload="none" poster="img/hero_poster.jpg?v=4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
   <div class="chip"><i></i>Интерактивный гид · Беременность</div>
   <h1>Подготовка к беременности и ваши <em class="s">анализы</em></h1>
   <p class="lead">Самопроверка для неё и для него и список анализов, которые стоит сдать до зачатия.</p>
