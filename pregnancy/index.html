@@ -1,886 +1,435 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
 <!-- security -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-21j9sBtBSdFvlJBmD1bKpvIXIuUkz4wDgKnqpmyXpP4='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zKlGJtC2sWWmbd+COrmf5m0bFAWzB81+0Iarn17gbaM='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="format-detection" content="telephone=no">
 <!-- /security -->
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B5F69">
 <title>Подготовка к беременности и ваши анализы · Шынгыс Садык</title>
-<meta name="description" content="Самопроверка за 3 минуты для неё и для него: 8 сигналов и список анализов, которые стоит сдать до зачатия.">
-<meta property="og:title" content="Подготовка к беременности и ваши анализы">
-<meta property="og:description" content="8 сигналов и список анализов для двоих, которые стоит сдать до зачатия">
-<meta property="og:image" content="https://shynggyssadyk.github.io/pregnancy/img/hero_poster.jpg">
-<meta property="og:url" content="https://shynggyssadyk.github.io/pregnancy/">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="img/logo.webp" type="image/webp">
-<link rel="preload" href="fonts/Geologica-cyrillic-189ca8.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Интерактивный гид: отметьте, что про вас, и получите свой список анализов до зачатия - для неё и для него.">
+<meta property="og:title" content="Подготовка к беременности и ваши анализы"><meta property="og:description" content="Отметьте, что про вас, и получите свой список анализов до зачатия - для неё и для него."><meta property="og:type" content="website">
+<link rel="icon" href="img/logo.webp"><link rel="preload" href="fonts/GolosText-cyrillic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/Onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* ===== Fonts: self-hosted variable faces (same files as the МГ landing) ===== */
-@font-face{font-family:'Geologica';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Geologica-cyrillic-189ca8.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+0492-0493,U+049A-049B,U+04A2-04A3,U+04AE-04AF,U+04B0-04B1,U+04BA-04BB,U+04D8-04D9,U+04E8-04E9,U+2116}
-@font-face{font-family:'Geologica';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Geologica-latin-d17690.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+20B8,U+20BD,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4-cyrillic-cbd890.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+0492-0493,U+049A-049B,U+04A2-04A3,U+04AE-04AF,U+04B0-04B1,U+04BA-04BB,U+04D8-04D9,U+04E8-04E9,U+2116}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/GolosText-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/GolosText-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Onest-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4-cyrillic-cbd890.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:'Source Serif 4';font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/SourceSerif4-latin-a6fe03.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-
-/* ===== Tokens + base (STYLE_SPEC §2) ===== */
-:root{--bg:#F7F4EE;--bg2:#EFE9DF;--card:#fff;--ink:#1C1915;--ink2:#47413A;--mute:#6E675D;--mute2:#6E675D;--tk:#06707A;--coral-t:#C7392C;
- --teal:#19C3D0;--tt:#077580;--tsoft:#E2F0EC;--line:#E7E0D4;--ctl:#D5CBBB;--btn-ink:#04262A;--cta:#F2B33D;--cta-ink:#2B1D02;
- --coral:#E5483A;--r:22px;--serif:'Source Serif 4',Georgia,serif}
+/* ===== tokens: the МГ landing's visual language ===== */
+:root{--bg:#F4F8F7;--alt:#EAF2F1;--ink:#13285B;--ink2:#4A587A;--mute:#66777A;--line:#E1EAE9;--rule:#BFD6D3;--ac:#14808A;--acs:#DDF1EF;--cta:#F2B33D;--cta-ink:#2B1D02;--warn:#B4472F;--warns:#FBEDE8;--hd:'Onest',system-ui,sans-serif;--tx:'Golos Text',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink2);font:400 18px/1.6 Geologica,system-ui,sans-serif;overflow-x:hidden}
-img,video{display:block;max-width:100%;height:auto}
-a{color:inherit}
-button{font:inherit;color:inherit}
-[hidden]{display:none!important}
-.w{max-width:560px;margin:0 auto;padding:0 20px}
-section{padding:56px 0;scroll-margin-top:52px}
-.alt{background:var(--bg2);--mute:var(--ink2);--mute2:var(--ink2)}
-.band{padding:52px 0;margin-top:52px}
-.band .sub-k{margin-top:0}
-h1,h2,h3{color:var(--ink);font-weight:450;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
-h1{font-size:clamp(34px,9.6vw,52px)}
-h2{font-size:clamp(28px,7.8vw,40px);margin-bottom:14px}
-h3{font-size:22px;line-height:1.25}
-p{text-wrap:pretty}
-em.s{font:italic 420 1.06em/1 var(--serif);color:var(--tt);letter-spacing:-.01em}
-strong{font-weight:inherit;color:var(--ink);background:linear-gradient(transparent 58%,#CDEFF2 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.card strong{background:linear-gradient(transparent 58%,#B9E8EC 58%)}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.skip{position:absolute;left:-999px;top:8px;z-index:60;background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px}
-.skip:focus{left:12px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.mt{margin-top:22px}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;background:var(--bg);color:var(--ink);font:400 18px/1.65 var(--tx);-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+img{display:block;max-width:100%;height:auto;-webkit-user-drag:none;user-select:none}
+svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #7BC8C4;outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 14px;border-radius:10px}
+.w{max-width:560px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.btn,.ob,.pill,.wmk,.seg label{font-family:var(--hd)}
+h1{font-weight:700;font-size:clamp(34px,10.2vw,46px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+h2{font-weight:500;font-size:clamp(28px,8vw,34px);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+h3{font-weight:700;font-size:19px;line-height:1.25;letter-spacing:-.015em}
+em.s{font:italic 400 1.05em/1 'Source Serif 4',Georgia,serif;letter-spacing:-.01em;color:var(--ac)}
+.kk{font-size:13px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);margin-bottom:14px}
+.p{margin-top:20px;color:var(--ink2)}.p b{font-weight:500;color:var(--ink)}
+mark{background:linear-gradient(transparent 58%,#BFE9E4 58%);color:var(--ink);font-weight:500}
+section{padding:64px 0}.alt{background:var(--alt)}.wh{background:#fff}
 .nw{white-space:nowrap}
-.sm{font-size:14px;color:var(--mute);line-height:1.5}
-
-/* icons: monoline, 1.6 stroke */
-svg.ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.ti{width:44px;height:44px;border-radius:12px;background:var(--tsoft);display:grid;place-items:center;flex:none}
-.alt .ti{background:#fff}
-.ti svg.ic{width:24px;height:24px;stroke:var(--ink)}
-
-/* ===== Lockup (§2.1) ===== */
-.lock{display:flex;align-items:center;gap:11px;text-decoration:none}
-.lock img{width:44px;height:44px;border-radius:50%;flex:none}
-.lock span{display:inline-grid;justify-items:start}
-.lock b{font-weight:600;font-size:16px;line-height:1.15;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);white-space:nowrap}
-.lock small{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);white-space:nowrap}
-
-/* ===== Sticky section nav + cabinet progress (§2.13, §2.12) ===== */
-.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);transform:translateY(-105%);transition:transform .3s}
-.nav.on{transform:none}
-.nav .in{display:flex;align-items:center;max-width:560px;margin:0 auto;height:52px}
-.nav .chips{flex:1;min-width:0;display:flex;overflow-x:auto;padding:0 18px 0 10px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent)}
-.nav .chips::-webkit-scrollbar{display:none}
-.nav .chips a{flex:none;display:flex;align-items:center;height:52px;padding:0 2px;font-size:14px;color:var(--ink2);text-decoration:none}
-.nav .chips a span{padding:6px 10px;border-radius:999px;transition:background .15s,color .15s}
-.nav .chips a.on span{background:var(--tsoft);color:var(--tk)}
-.nav .lbl{flex:none;padding:0 16px 0 6px;font-size:13px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
-.nav .rbar{position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:0;background:var(--line)}
-.nav .rbar i{border-radius:0}
-.rbar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
-.rbar i{display:block;height:100%;width:0;background:var(--teal);border-radius:99px;transition:width .2s}
-
-/* ===== Hero (§2.2) ===== */
-.hero{padding:18px 0 40px;background:linear-gradient(180deg,#FFFDF9 0,var(--bg) 100%)}
-.hph{position:relative;margin:20px -20px 0;height:min(78vw,330px);overflow:hidden;background:var(--bg);
- -webkit-mask-image:linear-gradient(180deg,#000 0,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 58%,transparent 100%)}
-.hph video{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.hph::before{content:"";position:absolute;inset:0;z-index:1;background:url(img/noise_s.png) 0 0/220px;opacity:.45;pointer-events:none}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid rgba(10,135,146,.45);border-radius:999px;color:var(--tk);font-size:14px;font-weight:450;background:#fff}
-.chip i{width:7px;height:7px;border-radius:50%;background:var(--teal)}
-.hero .chip{display:flex;width:fit-content;margin:-19px 0 16px;position:relative;z-index:2}
-.hero h1{margin-bottom:14px}
-.lead{font-size:18px;line-height:1.55;color:var(--ink2)}
-
-/* ===== Buttons (§2.5) ===== */
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;background:var(--cta);color:var(--cta-ink);font-weight:500;font-size:17px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 14px 30px -16px rgba(180,110,10,.7);transition:transform .15s,background .15s;width:100%;max-width:420px;text-align:center}
-.btn:active{transform:scale(.97)}
-.btn svg.ic{width:18px;height:18px;stroke-width:1.7}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border:1px solid var(--ctl)}
-.cta{margin-top:26px}
-.cta small,.cta-note{display:block;margin-top:10px;color:var(--mute);font-size:14px;line-height:1.5}
-.lnk{display:flex;align-items:center;gap:8px;min-height:48px;font-size:17px;color:var(--tk);text-decoration:none;font-weight:450;background:none;border:0;cursor:pointer}
-
-/* ===== Kicker (§2.3) ===== */
-.k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--tk);font-weight:450;margin-bottom:12px;line-height:1.4}
-
-/* ===== Facts (§2.8) ===== */
-.facts{display:flex;margin-top:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts>div{flex:1;min-width:0;padding:12px 0;font-size:13px;color:var(--ink2);line-height:1.3}
-.facts>div+div{padding-left:12px;border-left:1px solid var(--line)}
-.facts b{display:block;font:italic 440 26px/1.1 var(--serif);color:var(--tt);font-variant-numeric:tabular-nums lining-nums;margin-bottom:2px}
-.facts em{display:block;font-style:normal;font-size:13px;color:var(--mute2);margin-top:6px}
-.facts.big b{font-size:40px;letter-spacing:-.01em}
-.facts.big b small{font-size:22px}
-.facts.big>div{font-size:15px;padding:14px 0}
-.facts.big>div+div{padding-left:14px}
-
-/* ===== List rows (§2.6) ===== */
-.pl{list-style:none;margin-top:22px}
-.pl li{display:flex;gap:14px;align-items:center;padding:12px 0;min-height:56px;border-top:1px solid var(--line);font-size:17px;line-height:1.45;color:var(--ink)}
-.pl li:last-child{border-bottom:1px solid var(--line)}
-.pl .tx{display:block}
-.pl .tx b{display:block;font-weight:450}
-.pl .sub{display:block;font-size:14px;color:var(--mute2);line-height:1.4;margin-top:2px}
-.st{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ctl);display:grid;place-items:center;flex:none;background:#fff}
-.st svg.ic{width:16px;height:16px;stroke:#fff;stroke-width:2;opacity:0}
-.st.on,.ok .st{background:var(--tt);border-color:var(--tt)}
-.st.on svg.ic,.ok .st svg.ic{opacity:1}
-
-/* ===== Steps + timeline (§2.7) ===== */
-.steps{list-style:none;margin-top:22px}
-.steps li{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45;color:var(--ink2)}
-.steps li:last-child{border-bottom:1px solid var(--line)}
-.steps>li>i{font:italic 420 26px/1 var(--serif);color:var(--tt);min-width:20px;font-variant-numeric:lining-nums}
-.steps b{display:block;font-weight:450;color:var(--ink)}
-.steps span{display:block}
-.tl{list-style:none;margin-top:22px}
-.tl>li{position:relative;padding:0 0 26px 30px}
-.tl>li::before{content:"";position:absolute;left:6px;top:8px;bottom:-8px;width:1.5px;background:var(--line)}
-.tl>li:last-child{padding-bottom:0}
-.tl>li:last-child::before{display:none}
-.tl>li::after{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--teal);background:var(--bg)}
-.alt .tl>li::after{background:var(--bg2)}
-.tl>li.f::after{background:var(--teal)}
-.tl .d{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--tk);font-weight:450;line-height:1.3}
-.tl b{display:block;font-weight:450;color:var(--ink);font-size:18px;margin-top:4px}
-.tl p{font-size:17px;line-height:1.5;margin-top:4px}
-.shot{margin-top:14px}
-.shot img{border-radius:14px;border:1px solid var(--line);background:#fff}
-.shot .fade{max-width:240px;max-height:320px;overflow:hidden;border-radius:14px 14px 0 0;border:1px solid var(--line);border-bottom:0;-webkit-mask-image:linear-gradient(#000 68%,transparent);mask-image:linear-gradient(#000 68%,transparent)}
-.shot .fade img{width:100%;border:0;border-radius:0}
-.shot figcaption{font-size:14px;color:var(--mute);line-height:1.45;margin-top:8px}
-
-/* ===== Quote / stop (§2.9) ===== */
-.qt{margin-top:22px;font-size:18px;line-height:1.55;color:var(--ink);border-left:2px solid var(--teal);padding-left:14px}
-.stop{margin-top:18px;border-left:2px solid var(--coral);padding:2px 0 2px 14px}
-.stop summary{color:var(--ink);font-weight:450;min-height:48px;padding:6px 0}
-.stop summary>span{flex:1}
-.stop summary small{display:block;font-size:14px;color:var(--mute2);font-weight:400;margin-top:2px}
-.stop ul{list-style:none;margin:2px 0 10px}
-.stop li{padding:8px 0;border-top:1px solid var(--line);font-size:17px;color:var(--ink);display:flex;gap:10px;align-items:baseline}
-.stop li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--coral);transform:translateY(-2px)}
-.stop p{font-size:17px;line-height:1.55;padding-bottom:10px}
-.stop p a{color:var(--tk);display:inline;padding:6px 0;margin:-6px 0}
-
-/* ===== Accordion (§2.14) ===== */
-details{border-top:1px solid var(--line)}
-details:last-of-type{border-bottom:1px solid var(--line)}
-details.stop{border-top:0;border-bottom:0}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:56px;padding:12px 0;font-size:18px;font-weight:400;color:var(--ink);line-height:1.35}
-summary::-webkit-details-marker{display:none}
-summary::after,.pm{content:"+";flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--ctl);display:grid;place-items:center;color:var(--tt);font-size:18px;line-height:1;transition:background .15s}
-details[open]>summary::after{content:"−";background:var(--teal);border-color:var(--teal);color:var(--btn-ink)}
-details p{color:var(--ink2);font-size:17px}
-
-/* ===== Chips / tags (§2.10) ===== */
-.bn{display:inline-block;font-size:14px;color:var(--ink2);border:1px solid rgba(10,135,146,.4);border-radius:999px;padding:3px 10px;white-space:nowrap;line-height:1.4}
-.cp{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--ctl);background:#fff;font-size:14px;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s,color .15s;flex:none}
-.cp svg.ic{width:16px;height:16px}
-.cp.on{background:var(--tsoft);border-color:var(--teal);color:var(--tk)}
-
-/* ===== Cards (§2.11): quiz, case, plan frame ===== */
-.card{background:#fff;border-radius:var(--r);box-shadow:0 1px 0 rgba(28,25,21,.04),0 18px 40px -30px rgba(28,25,21,.35)}
-
-/* ===== Quiz (§2.15) ===== */
-.quiz{padding:18px 18px 22px;margin-top:22px}
-.qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:14px;color:var(--mute2);font-variant-numeric:tabular-nums}
-.qback{display:inline-flex;align-items:center;gap:2px;background:none;border:0;color:var(--tk);min-height:44px;cursor:pointer;font-size:15px}
-.qback svg.ic{width:18px;height:18px}
-.qback:disabled{opacity:.35;cursor:default}
-.qimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin-top:14px;background:var(--bg)}
-.quiz .qk{margin:18px 0 6px}
-#qrun{display:flex;flex-direction:column}
-#qslide{flex:1;display:flex;flex-direction:column}
-#qslide>h3{min-height:2.5em}
-#qslide>.qd{min-height:3em}
-.qd{font-size:17px;line-height:1.5;color:var(--ink2);margin-top:6px}
-.qans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.qans button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:999px;font-weight:500;font-size:17px;cursor:pointer;transition:transform .15s}
-.qans button svg.ic{width:18px;height:18px;stroke-width:1.7}
-.qans .no{background:#fff;color:var(--ink);border:1px solid var(--ctl)}
-.qans .yes{background:var(--teal);color:var(--btn-ink);border:0}
-.qans button:active{transform:scale(.97)}
-.fact{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:18px 0 0}
-.fact .ti{margin-bottom:4px}
-.fact p{font-size:17px;line-height:1.55;color:var(--ink)}
-.fact .btn{margin-top:auto;max-width:none}
-.fact p{margin-bottom:20px}
-.anl{padding:20px 0 6px}
-.anl ul{list-style:none}
-.anl li{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:17px;color:var(--ink)}
-.anl li:last-child{border-bottom:1px solid var(--line)}
-.result{display:none;padding-top:6px}
-.result.on{display:block}
-.score{display:flex;align-items:baseline;gap:8px}
-.score b{font:italic 440 64px/1 var(--serif);color:var(--tt);font-variant-numeric:tabular-nums lining-nums}
-.score span{font-size:14px;color:var(--mute2)}
-.result .rbar{margin:14px 0 18px}
-.result h3{margin-bottom:8px}
-.result>p{font-size:17px;line-height:1.55}
-.result .pl{margin-top:16px}
-.result .pl li{font-size:17px;min-height:52px;padding:10px 0}
-.rec{margin-top:24px}
-.rec .k{margin-bottom:0}
-.rec .steps{margin-top:10px}
-.rec .steps li{font-size:17px;color:var(--ink);align-items:baseline}
-.rec .btn{margin-top:14px}
-.result>.btn{margin-top:22px}
-.result .lnk{margin:6px auto 0}
-
-/* ===== Map scheme (§3.3) ===== */
-.gi{position:relative;max-width:min(300px,48vh);margin:22px auto 26px}
-.gi svg{display:block;width:100%;height:auto}
-.gi .org{fill:var(--tsoft);stroke:var(--tt);stroke-width:1.5;transition:fill .15s}
-.gi .org.sel{fill:var(--teal);fill:color-mix(in srgb,var(--teal) 35%,var(--tsoft))}
-.gi .tube-o{fill:none;stroke:var(--tt);stroke-linecap:round;stroke-linejoin:round}
-.gi .tube-i{fill:none;stroke:var(--tsoft);stroke-linecap:round;stroke-linejoin:round;transition:stroke .15s}
-.gi .sel .tube-i{stroke:var(--teal);stroke:color-mix(in srgb,var(--teal) 35%,var(--tsoft))}
-.gpin{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;display:grid;place-items:center;cursor:pointer;padding:0}
-.gpin span{width:28px;height:28px;border-radius:50%;background:#fff;border:1.5px solid var(--tt);display:grid;place-items:center;font:italic 420 17px/1 var(--serif);color:var(--tt);box-shadow:0 10px 24px -20px rgba(28,25,21,.5);transition:background .15s,color .15s}
-.gpin.on span{background:var(--ink);border-color:var(--ink);color:#fff}
-.olist{list-style:none;margin-top:18px}
-.olist button{display:flex;gap:14px;align-items:center;width:100%;min-height:60px;padding:12px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left;cursor:pointer;color:var(--ink)}
-.olist li:last-child button{border-bottom:1px solid var(--line)}
-.olist i{font:italic 420 26px/1 var(--serif);color:var(--tt);min-width:20px}
-.olist .tx{flex:1}
-.olist b{display:block;font-weight:450;font-size:17px;line-height:1.35}
-.olist small{display:block;font-size:14px;color:var(--mute2);line-height:1.4}
-.olist svg.ic{width:18px;height:18px;color:var(--tt)}
-#tests{margin-top:30px;scroll-margin-top:70px}
-#tests>summary b{display:block;font-weight:450}
-#tests>summary small{display:block;font-size:14px;color:var(--mute2);margin-top:2px}
-.groupt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--tk);margin:14px 0 4px}
-.acc{border-top:1px solid var(--line)}
-.stack .acc:last-child{border-bottom:1px solid var(--line)}
-.acc-h{display:flex;gap:14px;align-items:center;width:100%;min-height:68px;padding:12px 0;border:0;background:none;text-align:left;cursor:pointer;color:var(--ink)}
-.acc-h .tx{flex:1;min-width:0}
-.acc-h b{display:block;font-weight:450;font-size:17px;line-height:1.35}
-.acc-h small{display:block;font-size:14px;color:var(--mute2);line-height:1.4;margin-top:2px}
-.acc.open .pm{background:var(--teal);border-color:var(--teal);color:var(--btn-ink)}
-.acc-b{display:none;padding:0 0 16px 58px}
-.acc.open .acc-b{display:block}
-.acc-b p{font-size:17px;line-height:1.55;margin-bottom:12px}
-.acc-b b{font-weight:450;color:var(--ink)}
-.note{font-size:15px;line-height:1.55;padding:16px 0}
-
-/* ===== Do / don't (.fr) + Bristol ===== */
-.fr{margin-top:22px;border-top:2px solid var(--tt)}
-.fr.n{border-top-color:var(--coral)}
-.fr>small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--tk);padding:12px 0 2px}
-.fr .steps{margin-top:0}
-.fr .steps li:first-child{border-top:0}
-.fr .steps li>div{flex:1;min-width:0}
-.fr.n>small{color:var(--coral-t)}
-.fr ul{list-style:none}
-.fr li{padding:12px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.5}
-.fr li b{display:block;font-weight:450;color:var(--ink)}
-.bristol{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 0 -34px}
-.bristol button{min-height:46px;border-radius:12px;border:1px solid var(--ctl);background:#fff;color:var(--ink);font-size:17px;font-weight:450;cursor:pointer;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
-.bristol button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.binfo{margin-top:10px;font-size:15px;line-height:1.5;color:var(--ink2)}
-.binfo i{display:inline-block;min-width:0;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px}
-.binfo i.ok{background:var(--tt)}.binfo i.bad{background:var(--coral)}
-
-/* ===== Case (§2.19, showcase card) ===== */
-.case{padding:20px}
-.case .lbl{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--tk)}
-.case h3{margin:6px 0 10px}
-.case .fr{margin:0;padding:12px 0;border-top:1px solid var(--line)}
-.case .fr small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute2);margin-bottom:4px;padding:0}
-.case .fr p{font-size:17px;line-height:1.5;font-weight:400;color:var(--ink2)}
-.case .fr.y{border-top-color:var(--tt)}.case .fr.y small{color:var(--tk)}
-.case .note2{font-size:14px;color:var(--mute2);margin-top:8px;line-height:1.45}
-.h3b{font-size:26px;line-height:1.2}
-.sub-k{margin-top:40px}
-
-/* ===== Plan frame (§2.16 B, the one dark frame) ===== */
-.pc{position:relative;margin-top:30px;border-radius:var(--r);overflow:hidden;background:#0A1628;color:#fff;padding:26px 22px 24px;isolation:isolate}
-.pc::before{content:"";position:absolute;inset:0;z-index:-2;background:#0A1628 50% 30%/cover;filter:brightness(.55) saturate(.5)}
-.pc.bg::before{background-image:url(img/cover_tubes.jpg)}
-.pc::after{content:"";position:absolute;inset:0;z-index:-1;background:url(img/noise_s.png) 0 0/220px,linear-gradient(180deg,rgba(13,60,72,.45),#0A1628 80%)}
-.pc .pk{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9FE6EB}
-.pc h3{color:#fff;font-size:28px;line-height:1.15;margin:8px 0 12px}
-.pc h3 em.s{color:#7FE9F1}
-.pc p{font-size:17px;line-height:1.55;color:rgba(255,255,255,.84)}
-.pc .rbar{background:rgba(255,255,255,.18);margin-top:20px}
-.pc .rbar i{width:100%}
-.pc .ticks{position:relative;height:20px;font-size:13px;color:rgba(255,255,255,.8);margin-top:6px;font-variant-numeric:tabular-nums}
-.pc .ticks span{position:absolute;top:0;transform:translateX(-50%)}
-.pc .ticks span:first-child{left:0;transform:none}
-.pc .ticks span:last-child{left:auto;right:0;transform:none}
-.pc+.cta{margin-top:22px}
-.pc ul{list-style:none;margin-top:16px}
-.pc li{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);font-size:17px;line-height:1.45;color:rgba(255,255,255,.84)}
-.pc li b{font-weight:500;color:#fff}
-.pc li .st{background:transparent;border-color:#7FE9F1;width:24px;height:24px}
-.pc li .st svg.ic{opacity:1;stroke:#7FE9F1;width:14px;height:14px}
-.pc .pq{margin-top:16px;border-left:2px solid #7FE9F1;padding-left:12px;color:#fff}
-
-/* ===== Seats + booking (§2.17, §2.18) ===== */
-.seats{margin-top:44px}
-.seats .facts b{font-size:34px}
-.seats p.sm{margin-top:10px;font-size:15px;color:var(--ink2)}
-.book{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
-.bk-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:17px;color:var(--ink)}
-.bk-h b{display:block;font-weight:450}
-.bk-h small{display:block;font-size:14px;color:var(--mute2)}
-.bk-days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
-.bk-d{text-align:center;padding:8px 0;border-radius:12px;border:1px solid var(--line);font-size:13px;color:var(--mute2);background:transparent;line-height:1.3}
-.bk-d b{display:block;font-size:17px;font-weight:450;color:var(--ink);font-variant-numeric:tabular-nums}
-.bk-d.we{background:transparent;color:#7A8BA0}
-.bk-d.we b{color:#7A8BA0}
-.bk-seats{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:14px;color:var(--ink2)}
-.bk-s i{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--teal);margin-right:6px;vertical-align:-1px}
-.bk-s.busy i{background:var(--teal)}
-.bk-note{margin-top:10px;font-size:14px;color:var(--mute2);line-height:1.5}
-
-/* ===== Author appeal ===== */
-.appeal{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
-.appeal .lock{margin-bottom:18px}
-.appeal p{font-size:18px;line-height:1.6}
-.appeal p+p{margin-top:12px}
-.appeal .k.sub-k{margin-top:30px;margin-bottom:0}
-.appeal .pl{margin-top:8px}
-.appeal .pl li{font-size:17px}
-.gets{margin-top:6px;font-size:18px;line-height:1.6}
-.appeal .after{margin-top:22px}
-
-/* ===== Sources + footer (§2.20) ===== */
-#sources{padding:28px 0 calc(92px + env(safe-area-inset-bottom))}
-#why .facts{border-top:0;margin-top:6px}
-#sources summary{font-size:15px;min-height:48px}
-.src{padding:0 0 16px 20px;font-size:14px;color:var(--ink2);line-height:1.5}
-.src li+li{margin-top:6px}
-footer{padding:26px 0 30px;font-size:13px;line-height:1.5;color:var(--ink2)}
-
-/* ===== Bottom bar (§2.13 MG .bar) ===== */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s}
-.bar.on{transform:none}
-.bar .in{display:flex;align-items:center;gap:12px;max-width:560px;margin:0 auto}
-.bar .bi{flex:1;min-width:0;line-height:1.3;font-size:13px;color:var(--ink2)}
-.bar .bi b{display:block;font-size:15px;color:var(--ink);font-weight:500;white-space:nowrap}
-.bar .btn{width:auto;min-height:50px;padding:0 18px;font-size:17px;flex:none}
-.bar .bi>span{display:block;white-space:nowrap}
-.fab{position:relative;flex:none;width:50px;height:50px;border-radius:50%;border:1px solid var(--ctl);background:#fff;display:grid;place-items:center;color:var(--ink);cursor:pointer}
-.fab svg.ic{width:20px;height:20px}
-.fab b{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--teal);color:var(--btn-ink);font-size:13px;font-weight:500;line-height:18px;text-align:center;font-variant-numeric:tabular-nums}
-.fab:not(.on) b{display:none}
-
-/* ===== Sheet + toast ===== */
-.scrim{position:fixed;inset:0;z-index:30;background:rgba(28,25,21,.4);opacity:0;pointer-events:none;transition:opacity .25s}
-.scrim.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:31;max-width:560px;margin:0 auto;max-height:86vh;overflow:auto;overscroll-behavior:contain;background:#fff;border-radius:22px 22px 0 0;padding:8px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .25s ease-out,visibility 0s .25s}
-.sheet.on{transform:none;visibility:visible;transition:transform .25s ease-out}
-.grab{width:40px;height:4px;border-radius:99px;background:var(--line);margin:0 auto 10px}
-.sh-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
-.sh-h h3{font-size:22px}
-.x-btn{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--ctl);background:#fff;display:grid;place-items:center;color:var(--ink);cursor:pointer}
-.x-btn svg.ic{width:18px;height:18px}
-.sym{display:flex;gap:10px;align-items:baseline;padding:14px 0 4px;font-size:17px;color:var(--ink2)}
-.sym i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--coral);transform:translateY(-2px)}
-.trow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0 14px;border-bottom:1px solid var(--line)}
-.trow b{font-weight:500;color:var(--ink);font-size:17px;line-height:1.35}
-#shBody>.btn{margin:22px auto 0}
-#shBody>.btn.ghost{margin-top:10px}
-.mlist{list-style:none;counter-reset:m;margin-top:6px}
-.mlist li{counter-increment:m;display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:17px;color:var(--ink);line-height:1.4}
-.mlist li:last-child{border-bottom:1px solid var(--line)}
-.mlist li::before{content:counter(m);font:italic 420 22px/1 var(--serif);color:var(--tt);min-width:18px}
-.mlist li span{flex:1}
-.mlist button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:none;display:grid;place-items:center;color:var(--mute2);cursor:pointer}
-.mlist button svg.ic{width:18px;height:18px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.row2 .btn{width:100%;padding:0 12px;font-size:17px}
-.empty{padding:18px 0 8px;color:var(--ink2);font-size:17px}
-.sheet .sm{margin-top:18px}
-.sheet .sm+.btn{margin-top:10px}
-.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:40;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:14px;padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .25s;white-space:nowrap}
-.toast.on{opacity:1}
-.toast.bar-on{bottom:calc(84px + env(safe-area-inset-bottom))}
-.toast.top{bottom:auto;top:calc(64px + env(safe-area-inset-top))}
-
-@media (max-height:700px){.qimg{aspect-ratio:2/1}}
-@media (max-width:420px){.nav .chips{padding:0 14px 0 6px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 14px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 14px),transparent)}.nav .chips a{font-size:14px;padding:0}.nav .chips a span{padding:6px 7px}.nav .lbl{padding:0 12px 0 2px}}
-@media (max-width:380px){.bar{padding-left:12px;padding-right:12px}.bar .in{gap:10px}.fab{width:46px;height:46px}.bar .btn{padding:0 15px;font-size:15px}.bar .bi{font-size:13px}.bar .bi b{font-size:14px}}
-@media (min-width:600px){.hph{margin:20px 0 0;border-radius:14px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media (max-width:380px){.nav .chips a{padding:0 6px!important;font-size:13.5px}.nav .lbl{font-size:12.5px}}
-
-/* ===== Hormones: gender step, endocrine map, when-to-test chips ===== */
-.gsel{flex:1;display:flex;flex-direction:column}
-.gpad{width:100%;aspect-ratio:2/1;margin-top:14px;border-radius:14px;background:var(--tsoft);display:flex;align-items:center;justify-content:center;gap:30px}
-.gpad svg.ic{width:64px;height:64px;stroke:var(--ink);stroke-width:1.2}
-.gbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:18px}
-.gbtns button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:999px;border:1px solid var(--ctl);background:#fff;color:var(--ink);font-weight:500;font-size:17px;cursor:pointer;transition:transform .15s,background .15s,color .15s}
-.gbtns button svg.ic{width:20px;height:20px}
-.gbtns button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.gbtns button:active{transform:scale(.97)}
-.gi .ld circle{stroke:none}
-.acc-h b .bn{font-size:13px;padding:1px 8px;margin-left:4px;vertical-align:2px;color:var(--tk)}
-.when{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0 -34px}
-.when button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--ctl);background:#fff;color:var(--ink);font-size:15px;cursor:pointer;transition:background .15s,color .15s}
-.when button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.when+.binfo{margin-left:-34px}
-.gets-l li{min-height:60px}
-.steps span.nw,.pl span.nw{display:inline}
-.nb{white-space:nowrap}
-/* hero: CTA above the fold on short screens (as heart); video less washed out under the fade */
-.hph{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 76%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 76%,transparent 100%)}
-.hph::before{opacity:.3}
-@media (max-height:700px){.hph{height:220px}}
-img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
-
-/* top section nav removed 28.11.2026 at the owner's request */
-.nav{display:none!important}section{scroll-margin-top:12px}
-/* white background 28.11.2026 at the owner's request */
-:root{--bg:#fff;--bg2:#F4F6F7}.hero{background:#fff}
-/* МГ style 06.12.2026 at the owner's request: palette, hero and CTA of /gramotnost/ */
-:root{--bg:#F4F8F7;--bg2:#EAF2F1;--ink:#13285B;--ink2:#4A587A;--mute:#5F7175;--mute2:#5F7175;--tk:#14808A;--tt:#14808A;--teal:#2BB3AE;--tsoft:#DDF1EF;--line:#E1EAE9;--ctl:#C9DAD8}
-.hero{background:radial-gradient(520px 420px at 80% 30%,rgba(124,201,191,.55),transparent 70%),linear-gradient(160deg,#0B5F69 0%,#178C93 52%,#5DB8B0 100%);color:#fff;padding:22px 0 34px}
-.hero .lock b{color:#fff}.hero .lock small{color:#CFF1EC}
-.hero .chip{margin:30px 0 18px;background:rgba(255,255,255,.18);border:0;color:#fff}.hero .chip i{background:#F2B33D}
-.hero h1{color:#fff;font-weight:500}.hero h1 em.s{color:#fff}
-.hero .lead{color:#E9F7F5;font-size:19px;line-height:1.4}
-.hero .cta small{color:#CFF1EC}
-.hero .facts{border:1px solid rgba(255,255,255,.35);border-radius:22px;background:rgba(255,255,255,.14);padding:4px 16px;margin-top:26px}
-.hero .facts>div{color:#DDF3F0}.hero .facts>div+div{border-left-color:rgba(255,255,255,.28)}
-.hero .facts b{color:#fff;font:500 24px/1.15 Geologica,sans-serif;letter-spacing:-.02em}
-.btn{box-shadow:none}
-.cta .btn{justify-content:space-between;padding:0 8px 0 26px}
-.cta .btn::after{content:"";flex:none;width:40px;height:40px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2313285B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 7l5 5-5 5'/%3E%3C/svg%3E") center/18px no-repeat}
-.pc{background:#13285B}
-strong,.card strong{background:linear-gradient(transparent 58%,#CDEEEA 58%)}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">К содержанию</a>
-
-<!-- Monoline icon sprite: stroke inherits from the <svg class="ic">, one teal accent at .35 -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v14"/></symbol>
-  <symbol id="i-adr" viewBox="0 0 24 24"><path d="M 13.5 7.5 c-5-1-8.5 3-8.5 8 s 3 8 7 7.5 c 2.5-0.5 3-2.5 2-4 s-2-2.5-0.5-4 3.5-2 3.5-4-1.5-3-3.5-3.5 z"/><path d="M 7.5 8.5 c 1-3.5 5-5.5 8.5-4-1.5 2.5-4.5 3.5-8.5 4 z" fill="#19C3D0" fill-opacity=".35"/></symbol>
-  <symbol id="i-axis" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="3" fill="#19C3D0" fill-opacity=".35"/><path d="M 12 7.5 v 4 M 12 11.5 l-6 4.5 M 12 11.5 v 5 M 12 11.5 l 6 4.5"/><circle cx="5" cy="18" r="2.25"/><circle cx="12" cy="19" r="2.25"/><circle cx="19" cy="18" r="2.25"/></symbol>
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M 12 2 s-6.5 7.5-6.5 12 a 6.5 6.5 0 0 0 13 0 c 0-4.5-6.5-12-6.5-12 z" fill="#19C3D0" fill-opacity=".35"/><path d="M 9 14.5 a 3 3 0 0 0 3 3"/></symbol>
-  <symbol id="i-female" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="5.5" fill="#19C3D0" fill-opacity=".35"/><path d="M 12 14 v 8 M 8.5 18.5 h 7"/></symbol>
-  <symbol id="i-head" viewBox="0 0 24 24"><path d="M 15 22 v-3.5 h 2 c 1 0 1.5-0.5 1.5-1.5 v-2.5 l 1.5-0.5-1.5-3 c 0-4.5-3-8-7.5-8 s-7.5 3-7.5 7.5 c 0 3 1.5 5 3 6.5 v 5"/><circle cx="12" cy="11.5" r="2" fill="#19C3D0" fill-opacity=".35"/></symbol>
-  <symbol id="i-male" viewBox="0 0 24 24"><circle cx="10" cy="14" r="5.5" fill="#19C3D0" fill-opacity=".35"/><path d="m 14 10 6-6 M 15 4 h 5 v 5"/></symbol>
-  <symbol id="i-mol" viewBox="0 0 24 24"><circle cx="8.5" cy="9" r="4.5"/><path d="M8.5 13.5V21M5.5 18h6"/><circle cx="15.5" cy="14.5" r="4.5" fill="#19C3D0" fill-opacity=".35"/><path d="m18.7 11.3 3.3-3.3M18.5 8H22v3.5"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M 17 16 a 7.5 7.5 0 0 1-9-10.5 7.5 7.5 0 1 0 9 10.5 z" fill="#19C3D0" fill-opacity=".35"/><path d="M 18 4 v 3 M 16.5 5.5 h 3"/></symbol>
-  <symbol id="i-stress" viewBox="0 0 24 24"><path d="M 7 15 h 11 a 4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.5-1 4 4 0 0 0-0.5 9 z" fill="#19C3D0" fill-opacity=".35"/><path d="m 12.5 13-2.5 4.5 h 3.5 l-2 4.5"/></symbol>
-  <symbol id="i-sugar" viewBox="0 0 24 24"><path d="m 12 3 7.5 4 v 9 l-7.5 4-7.5-4 V 7 z" fill="#19C3D0" fill-opacity=".35"/><path d="m 4.5 7 7.5 4 7.5-4 M 12 11 v 9"/></symbol>
-  <symbol id="i-thy" viewBox="0 0 24 24"><path d="M 11.5 9 c-1.5-4-7.5-5-7.5 1 0 4.5 2 8 4.5 8 2 0 3-2 3-4.5 z M 12.5 9 c 1.5-4 7.5-5 7.5 1 0 4.5-2 8-4.5 8-2 0-3-2-3-4.5 z" fill="#19C3D0" fill-opacity=".35"/><path d="M 10 13 c 1 0.75 3 0.75 4 0"/></symbol>
-</svg>
-
-<nav class="nav" id="nav" aria-label="Разделы" hidden>
-  <div class="in"><div class="chips" id="chips"><a href="#quiz"><span>Тест</span></a><a href="#why"><span>Почему</span></a><a href="#map"><span>Анализы</span></a><a href="#today"><span>План</span></a><a href="#invite"><span>Чек⁠-⁠ап</span></a></div><span class="lbl" id="pTxt" aria-label="Раздел 1 из 5 · осталось ~6 мин">1 из 5 · ~6 мин</span></div>
-  <div class="rbar" aria-hidden="true"><i id="pbar"></i></div>
-</nav>
-
-<header class="hero" id="top"><div class="w">
-  <a class="lock" href="#top" aria-label="Шынгыс Садык · Метаболическое здоровье"><img src="img/logo.webp" alt="" width="44" height="44"><span><b>Шынгыс Садык</b><small>Метаболическое здоровье</small></span></a>
-  <div class="chip"><i></i>Интерактивный гид · Беременность</div>
-  <h1>Подготовка к беременности и ваши <em class="s">анализы</em></h1>
-  <p class="lead">Самопроверка для неё и для него и список анализов, которые стоит сдать до зачатия.</p>
-  <div class="cta"><a class="btn" href="#quiz" data-ev="hero_quiz">Пройти самопроверку</a><small>Займёт 3 минуты</small></div>
-  <div class="facts"><div><b>8</b>вопросов</div><div><b>4</b>зоны на карте</div><div><b>10</b>анализов</div></div>
-</div></header>
-
+/* ===== top bar ===== */
+.top{position:sticky;top:0;z-index:40;background:rgba(244,248,247,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:10px;height:63px}
+.top img{width:36px;height:36px;border-radius:10px;flex:none}
+.wmk{display:flex;flex-direction:column;line-height:1.1;font-size:15px;flex:1;min-width:0}.wmk b{font-weight:600;letter-spacing:-.02em}.wmk span{font:400 12.5px/1.3 var(--tx);color:var(--mute)}
+.top .tb{background:var(--cta);color:var(--cta-ink);border-radius:999px;padding:9px 16px;font:700 14px/1.6 var(--hd);white-space:nowrap}
+/* ===== hero ===== */
+.hero{position:relative;background:radial-gradient(520px 420px at 80% 30%,rgba(124,201,191,.55),transparent 70%),linear-gradient(160deg,#0B5F69 0%,#178C93 52%,#5DB8B0 100%);color:#fff;padding:48px 0 36px;overflow:hidden}
+.hero .w{position:relative}.hero .w>*{position:relative;z-index:1}
+.hero .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.hero .kk{color:#CFF1EC;margin:0}
+.pill{background:rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;line-height:1.6}
+.hero h1{margin-top:24px}.hero em.s{color:#D9F7F1}
+.sub{font:500 21px/1.32 var(--hd);letter-spacing:-.02em;margin-top:22px;text-wrap:balance}
+.hero .ill{position:absolute;z-index:0;width:420px;height:420px;right:-220px;top:auto;bottom:-170px;pointer-events:none;opacity:.55}
+.who{margin-top:28px}.who legend{font-size:14px;color:#DDF3F0;margin-bottom:10px;padding:0}
+fieldset{border:0;min-width:0}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:4px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:grid;place-items:center;min-height:48px;border-radius:999px;font-weight:600;font-size:16px;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease);text-align:center;line-height:1.15}
+.seg input:checked+label{background:#fff;color:var(--ink)}
+.seg input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.seg.lt{background:var(--alt);border-color:var(--line);max-width:260px;grid-template-columns:repeat(2,minmax(0,1fr))}.seg.lt label{min-height:44px;color:var(--ink2)}.seg.lt input:checked+label{background:var(--ac);color:#fff}.seg.lt input:focus-visible+label{outline-color:#7BC8C4}
+.btn,.ob{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding:6px 6px 6px 26px;border-radius:999px;font-weight:700;font-size:17px;line-height:1.3;border:0;width:100%;text-align:left;transition:transform .2s var(--ease)}
+.btn{background:var(--cta);color:var(--cta-ink)}
+.ob{border:1.5px solid var(--ac);color:var(--ac);background:transparent}
+.btn:active,.ob:active{transform:scale(.98)}
+.ar{width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}.ar svg{width:18px;height:18px;stroke-width:2;color:var(--ink)}
+.ob .ar{background:var(--acs)}.ob .ar svg{color:var(--ac)}
+.hero .btn{margin-top:16px}
+.glass{margin-top:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.42);border-radius:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 6px}
+.glass div{padding:16px 12px}.glass div+div{border-left:1px solid rgba(255,255,255,.22)}
+.glass b{display:block;font:700 24px/1.1 var(--hd);letter-spacing:-.03em}.glass span{display:block;font-size:14px;line-height:1.35;color:#E1F4F1;margin-top:6px}
+@keyframes hz{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+.hero .row,.hero h1,.hero .sub,.hero .who,.hero .btn,.hero .glass{animation:hz .6s var(--ease) both}.hero .sub{animation-delay:.1s}.hero .who,.hero .btn{animation-delay:.2s}.hero .glass{animation-delay:.3s}
+/* ===== signals ===== */
+.sigs{margin-top:28px;background:#fff;border-radius:28px;overflow:hidden}
+.sg{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-top:1px solid var(--line);cursor:pointer;transition:background .2s}
+.sg:first-child{border-top:0}
+.sg input{position:absolute;opacity:0}
+.sg .bx{flex:none;width:28px;height:28px;margin-top:1px;border-radius:9px;border:1.5px solid var(--rule);display:grid;place-items:center;color:transparent;transition:background .2s var(--ease),border-color .2s,transform .2s var(--ease)}
+.sg .bx svg{width:16px;height:16px;stroke-width:2.6}
+.sg input:checked~.bx{background:var(--ac);border-color:var(--ac);color:#fff;transform:scale(1.06)}
+.sg input:focus-visible~.bx{outline:3px solid #7BC8C4;outline-offset:2px}
+.sg.on{background:#F3FAF9}
+.sg b{display:block;font:600 17px/1.3 var(--hd);letter-spacing:-.01em}.sg small{display:block;font-size:15px;line-height:1.4;color:var(--mute);margin-top:3px}
+.sg .tg{display:inline-block;font:700 11.5px/1 var(--hd);letter-spacing:.04em;text-transform:uppercase;color:var(--ac);background:var(--acs);border-radius:999px;padding:4px 8px;margin-bottom:6px}
+.cnt{margin-top:16px;font-size:15px;color:var(--mute)}
+/* ===== list ===== */
+.sum{margin-top:22px;background:var(--acs);border-radius:24px 24px 24px 6px;padding:20px 22px}
+.sum h3{font-size:20px}.sum p{font-size:16.5px;line-height:1.5;color:var(--ink2);margin-top:8px}
+.sum.care{background:#EEF1FA}
+.acc{margin-top:26px;border-top:1px solid var(--line)}
+details.ac{border-bottom:1px solid var(--line)}
+details.ac summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+details.ac summary::-webkit-details-marker{display:none}
+.ac .hd{flex:1;min-width:0}.ac h3{font-weight:600;font-size:19px;line-height:1.3;letter-spacing:0}
+.ac .m{font-size:15px;line-height:1.45;color:var(--mute);margin-top:4px}
+.bdg{display:inline-block;background:var(--acs);color:var(--ac);font:700 12px/1 var(--hd);border-radius:999px;padding:5px 9px;margin-left:6px;vertical-align:3px;white-space:nowrap}
+.bdg.y{background:#FCEFD3;color:#7A5200}
+.pm{flex:none;width:28px;height:28px;display:grid;place-items:center;color:var(--ac);transition:transform .3s var(--ease);margin-top:1px}.pm svg{width:20px;height:20px}
+details[open]>summary .pm{transform:rotate(45deg)}
+.ac .bd2{padding:0 0 22px;font-size:16.5px;line-height:1.55;color:var(--ink2)}
+.ac .bd2 p+p{margin-top:10px}.ac .bd2 b{font-weight:500;color:var(--ink)}
+.acts{display:grid;gap:10px;margin-top:26px}
+.fine{font-size:14px;line-height:1.5;color:var(--mute);margin-top:14px}
+/* ===== body map ===== */
+.mapw{margin-top:24px;background:#fff;border-radius:28px;padding:20px 16px 8px}
+.mapw .seg{margin:0 auto}
+.bd{display:block;width:100%;max-width:340px;margin:10px auto 0;height:auto}
+.sil path{fill:#E4F1EF;stroke:#B5D3CF;stroke-width:1.5}
+.ctx{stroke:#B5D3CF;stroke-width:1.2}
+.org{stroke:var(--ac);stroke-width:1.8;transition:opacity .3s}
+.org .fill{fill:#BFE9E4;transition:fill .3s}.org .soft{stroke:#8FC4C0;stroke-width:1.2}.org .scr{fill:#E4F1EF;stroke:#B5D3CF;stroke-width:1.5}
+.org.on .fill{fill:var(--cta)}
+.pin{cursor:pointer;outline:none}.pin:focus-visible circle:not(.hit){stroke-width:3.2}.pin path{stroke:var(--ac);stroke-width:1.2;stroke-dasharray:2 3}
+.pin circle{fill:#fff;stroke:var(--ac);stroke-width:1.6;transition:fill .25s}.pin .hit{fill:transparent;stroke:none}
+.pin text{font:700 14px var(--hd);fill:var(--ac);stroke:none;text-anchor:middle;transition:fill .25s}
+.pin.on circle:not(.hit){fill:var(--ac)}.pin.on text{fill:#fff}
+.gw .bm,.gm .bw{display:none}
+.zl{display:grid;gap:8px;margin-top:14px}
+.zb{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1.5px solid transparent;border-radius:18px;padding:12px 14px;min-height:60px;transition:border-color .2s,background .2s}
+.zb i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--acs);color:var(--ac);display:grid;place-items:center;font:700 14px var(--hd);font-style:normal;transition:background .2s,color .2s}
+.zb b{display:block;font:600 17px/1.25 var(--hd)}.zb small{display:block;font-size:14.5px;line-height:1.35;color:var(--mute)}
+.zb[aria-pressed=true]{border-color:var(--ac);background:#F3FAF9}.zb[aria-pressed=true] i{background:var(--ac);color:#fff}
+.zp{margin-top:12px;background:#fff;border-radius:24px 24px 24px 6px;padding:20px 22px}
+.zp p{font-size:16.5px;line-height:1.55;color:var(--ink2);margin-top:8px}
+.zp ul{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
+.zp li{padding:11px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}.zp li:last-child{border-bottom:0;padding-bottom:0}
+.zp li b{font-weight:500}.zp li small{display:block;font-size:14.5px;color:var(--mute)}
+/* ===== steps ===== */
+.st{margin-top:30px;display:grid;gap:34px}
+.icr{display:flex;align-items:center;margin-bottom:16px}
+.ic{width:52px;height:52px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;flex:none}.ic svg{width:24px;height:24px;stroke-width:2}
+.ln{flex:1;height:2px;margin-left:14px;background:#C8DEDD}
+.st .kk{font-size:12px;letter-spacing:.06em;margin:0}.st h3{margin:6px 0 8px}.st p{font-size:16.5px;line-height:1.5;color:var(--ink2)}
+.no{margin-top:36px;background:var(--warns);border-radius:28px;padding:22px}
+.no .kk{color:var(--warn);margin-bottom:6px}
+.no ul{list-style:none}.no li{display:flex;gap:12px;padding:14px 0;border-top:1px solid rgba(180,71,47,.18);font-size:16.5px;line-height:1.5;color:var(--ink2)}.no li:first-child{border-top:0}
+.no li svg{flex:none;width:20px;height:20px;color:var(--warn);margin-top:3px;stroke-width:2.2}.no li b{display:block;font:600 17px/1.3 var(--hd);color:var(--ink)}
+.gar{display:flex;gap:14px;background:#fff;border-radius:28px;padding:22px;margin-top:24px}
+.gar>svg{width:34px;height:34px;color:var(--ac);flex:none}
+.gar h3{font-size:18px}.gar ul{margin:10px 0 0 18px;font-size:16px;line-height:1.5;color:var(--ink2)}.gar li{padding:2px 0}.gar p{font-size:16px;line-height:1.5;color:var(--ink2);margin-top:10px}
+.nums2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.nb{background:var(--bg);border:1.5px solid var(--rule);border-radius:24px;padding:18px}
+.nb b{display:block;font:700 40px/1 var(--hd);letter-spacing:-.04em;color:var(--ac)}.nb p{font-size:15.5px;line-height:1.4;margin-top:10px}.nb small{display:block;font-size:13px;line-height:1.4;color:var(--mute);margin-top:8px}
+/* ===== formats ===== */
+.tars{background:linear-gradient(170deg,#E3F2F0 0%,#F4F8F7 60%)}
+.b5{display:flex;gap:18px;align-items:center;background:#fff;border:1.5px solid var(--rule);border-radius:28px;padding:20px 22px;margin-top:24px}
+.b5 .n{font:700 64px/1 var(--hd);color:var(--ac);letter-spacing:-.04em;flex:none}.b5 .kk{margin-bottom:6px}.b5 p{font-size:16px;line-height:1.5}
+.tf{background:var(--bg);border:1.5px solid var(--rule);border-radius:28px;padding:24px;margin-top:30px;position:relative}
+.tf.rec{background:var(--acs);border-color:transparent;box-shadow:0 0 0 3px var(--ac)}
+.tag{position:absolute;top:-16px;right:20px;background:var(--ink);color:#fff;border-radius:999px;padding:3px 14px;font:700 14px/1.6 var(--hd)}
+.tf h3{font-size:26px;line-height:1.1;letter-spacing:-.025em}.tf .d{font-size:16px;line-height:1.5;color:var(--ink2);margin-top:10px}
+.tf .inc{font:600 16px/1.6 var(--hd);margin-top:22px}
+.tf ul{list-style:none;margin-top:6px}.tf li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}.tf.rec li{border-top-color:rgba(20,128,138,.22)}
+.ck{width:18px;height:18px;color:var(--ac);flex:none;margin-top:3px;stroke-width:2.2}
+.tf .cost{font-size:15px;line-height:1.5;color:var(--ink2);margin-top:18px}
+.tf .btn,.tf .ob{margin-top:14px}
+/* ===== author ===== */
+.au{margin-top:24px}.au>img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:24px;box-shadow:0 14px 40px rgba(18,48,74,.08)}
+.au .in{padding-top:26px}.au h3{font-size:26px;letter-spacing:-.02em}.au .r{font-size:17px;color:var(--ink2);margin-top:4px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px;border-top:1px solid var(--rule);padding-top:16px;text-align:center}
+.nums b{display:block;font:700 23px/1.2 var(--hd);letter-spacing:-.02em;color:var(--ac)}.nums span{font-size:13px;color:var(--ink2)}
+.edu{display:flex;gap:14px;align-items:center;margin-top:18px;font-size:14px;color:var(--ink2);line-height:1.4}.edu img{width:128px;height:auto;flex:none}
+/* ===== faq, fin, footer ===== */
+details.q{border-bottom:1px solid var(--line)}details.q:first-of-type{border-top:1px solid var(--line);margin-top:22px}
+details.q summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font:500 20px/1.3 var(--hd)}
+details.q summary::-webkit-details-marker{display:none}
+details.q p{padding:0 0 22px;color:var(--ink2);font-size:17px}
+details.q ol{padding:0 0 22px 20px;color:var(--ink2);font-size:14.5px;line-height:1.5}details.q ol li{padding:4px 0}
+.fin{background:radial-gradient(360px 260px at 90% 0%,rgba(42,163,173,.4),transparent 70%),linear-gradient(160deg,#0F1D3D,#1A2C55);color:#fff;border-radius:28px;padding:32px 24px}
+.fin .kk{color:#A9D3F2}.fin em.s{color:#A9D3F2}.fin p{color:#C9D6EE;margin-top:12px}.fin .btn{margin-top:22px}
+footer{padding:44px 0 120px;font-size:14px;color:var(--mute);line-height:1.6}
+footer .fn{display:block;font:600 17px var(--hd);color:var(--ink);margin-bottom:4px}footer p{margin:0 0 10px}
+/* ===== sticky dock ===== */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:35;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s var(--ease)}
+.dock.on{transform:none}
+.dock .in{max-width:512px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.dock a.l{flex:1;min-width:0;line-height:1.25;font-size:13.5px;color:var(--mute)}.dock a.l b{display:block;font:600 16px/1.25 var(--hd);color:var(--ink);white-space:nowrap}
+.dock .btn{width:auto;min-height:52px;padding:4px 4px 4px 20px;font-size:16px;flex:none}.dock .ar{width:44px;height:44px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-size:15px;transition:.3s;pointer-events:none;z-index:50;white-space:nowrap}.toast.on{opacity:1;transform:translate(-50%,0)}
+/* reveal on scroll: content is visible without JS */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}.js .rv.in{opacity:1;transform:none}
+@media(min-width:760px){.top .tb{display:block}.hero .ill{width:600px;height:600px;right:-400px;top:10px;bottom:auto;opacity:.8}}
+@media(max-width:759px){.top .tb{display:none}}
+@media(max-width:360px){.w{padding:0 18px}.seg label{font-size:15px}.glass span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style></head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="w"><img src="img/logo.webp" alt="" width="36" height="36"><span class="wmk"><b>Шынгыс Садык</b><span>Метаболическое здоровье</span></span><a class="tb" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Оставить заявку</a></div></header>
 <main id="main">
 
-<section id="quiz"><div class="w">
-  <div class="k">Шаг 1 из 5 · самопроверка</div>
-  <h2>8 сигналов, которые стоит проверить до <em class="s">зачатия</em></h2>
-  <details class="stop" id="stop">
-    <summary><span>Когда не стоит ждать?<small>4 ситуации - проверьте сначала</small></span></summary>
-    <ul>
-      <li>Пробуете год, а беременность не наступает</li>
-      <li>Вам 35 или больше, и пробуете уже полгода</li>
-      <li>Нет месячных больше 3 месяцев, и это не беременность</li>
-      <li>Две потери беременности подряд</li>
-    </ul>
-    <p>Есть хотя бы один пункт? Это повод идти к репродуктологу, не откладывая. Обмен веществ можно разбирать параллельно - <a href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="stop_form">заполните анкету</a>: составлю список анализов и разберу результаты.</p>
-  </details>
-  <!-- quiz photos: Pexels (Pexels license) -->
-  <div class="card quiz" aria-live="polite">
-    <div id="qrun">
-      <div class="qtop"><button class="qback" id="qback" type="button" disabled aria-label="Назад"><svg class="ic"><use href="#i-left"/></svg>Назад</button><span id="qcount">Старт</span></div>
-      <div class="rbar" aria-hidden="true"><i id="qbar"></i></div>
-      <div id="qslide"></div>
-      <div class="qans" id="qans">
-        <button id="qno" class="no" type="button" aria-label="Нет">Нет</button>
-        <button id="qyes" class="yes" type="button" aria-label="Да"><svg class="ic"><use href="#i-check"/></svg>Да</button>
-      </div>
-    </div>
-    <div class="result" id="qres">
-      <div class="score" id="score" role="img"><b id="rnum">0</b><span>из 8 совпало</span></div>
-      <div class="rbar" aria-hidden="true"><i id="rbar"></i></div>
-      <h3 id="rtitle"></h3>
-      <p id="rtext"></p>
-      <div id="rmatched"></div>
-      <div id="rrec"></div>
-      <a class="btn" id="rcta" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="quiz_form">Разобрать мой случай</a>
-      <small class="cta-note">Короткая анкета. Я напишу вам сам и подберу формат.</small>
-      <button class="lnk" id="qagain" type="button">Пройти заново</button>
-    </div>
-  </div>
+<section class="hero" id="top"><div class="w">
+<svg class="ill" viewBox="0 0 220 220" aria-hidden="true"><defs><radialGradient id="hg"><stop offset="0" stop-color="#EFFFF8" stop-opacity=".9"/><stop offset=".45" stop-color="#A8F5D6" stop-opacity=".4"/><stop offset="1" stop-color="#A8F5D6" stop-opacity="0"/></radialGradient></defs><circle cx="110" cy="110" r="108" fill="url(#hg)" stroke="none"/><circle cx="92" cy="110" r="52" stroke="#A8F5D6" stroke-width="9" opacity=".9"/><circle cx="134" cy="110" r="52" stroke="#fff" stroke-width="9" opacity=".85"/></svg>
+<div class="row"><span class="kk">Интерактивный гид</span><span class="pill">2 минуты</span></div>
+<h1>Подготовка к&nbsp;беременности и&nbsp;ваши <em class="s">анализы</em></h1>
+<p class="sub">Отметьте, что про вас, и&nbsp;получите свой список анализов до&nbsp;зачатия</p>
+<fieldset class="who"><legend>Для кого собрать список?</legend>
+<div class="seg" id="who"><input type="radio" name="who" id="who-p" value="p" checked><label for="who-p">Для пары</label><input type="radio" name="who" id="who-w" value="w"><label for="who-w">Для неё</label><input type="radio" name="who" id="who-m" value="m"><label for="who-m">Для него</label></div></fieldset>
+<a class="btn" href="#signals">Собрать мой список<i class="ar"><svg viewBox="0 0 24 24"><path d="M12 5v13M7 13l5 5 5-5"/></svg></i></a>
+<div class="glass"><div><b>10</b><span>анализов для неё и&nbsp;для него</span></div><div><b>4</b><span>железы на&nbsp;схеме тела</span></div><div><b>13</b><span>источников</span></div></div>
 </div></section>
 
-<section id="why" class="alt"><div class="w">
-  <div class="k">Шаг 2 из 5 · почему так</div>
-  <h2>К беременности готовятся <em class="s">двое</em> - и заранее</h2>
-  <ul class="pl chain">
-    <li><span class="ti"><svg class="ic"><use href="#i-drop"/></svg></span><span class="tx"><b>Дефициты и обмен веществ</b><span class="sub">железо, витамин D, фолат, сахар и инсулин</span></span></li>
-    <li><span class="ti"><svg class="ic"><use href="#i-axis"/></svg></span><span class="tx"><b>Щитовидная и половые гормоны</b><span class="sub">цикл, овуляция, выработка спермы</span></span></li>
-    <li><span class="ti"><svg class="ic"><use href="#i-mol"/></svg></span><span class="tx"><b>Зачатие и первые недели</b><span class="sub">то, что можно привести в порядок, приводят в порядок до теста</span></span></li>
-  </ul>
-  <div class="facts big">
-    <div><b>1<small> из 6</small></b>людей сталкивается с бесплодием в течение жизни<em>ВОЗ, 2023: около 17,5% взрослых</em></div>
-    <div><b>~50<small>%</small></b>ранних потерь связаны со случайными хромосомными ошибками<em>ACOG, 2018. Это не чья-то вина</em></div>
-  </div>
-  <p class="qt">На хромосомы повлиять нельзя. На железо, щитовидную, сахар и сон - можно.</p>
+<section class="alt" id="signals"><div class="w">
+<div class="kk">Шаг 1 · самопроверка</div>
+<h2>Отметьте, что <em class="s">про вас</em></h2>
+<p class="p">Ничего не&nbsp;подходит&nbsp;- тоже ответ: тогда покажу базовый список. Ответы никуда не&nbsp;отправляются.</p>
+<div class="sigs" id="sigs"></div>
+<p class="cnt" id="cnt" aria-live="polite"></p>
 </div></section>
 
-<section id="map"><div class="w">
-  <div class="k">Шаг 3 из 5 · что проверить</div>
-  <h2>Что влияет на зачатие - и какой анализ это <em class="s">покажет</em></h2>
-  <p class="lead">Нажмите на номер.</p>
-  <div class="gi endo" id="gi">
-    <svg viewBox="0 0 240 400" role="img" aria-label="Схема: гипофиз, щитовидная железа, поджелудочная, половые железы">
-      <defs><linearGradient id="tf" gradientUnits="userSpaceOnUse" x1="0" y1="270" x2="0" y2="346"><stop offset="0" stop-color="#F1ECE3"/><stop offset="1" stop-color="#F1ECE3" stop-opacity="0"/></linearGradient><linearGradient id="ts" gradientUnits="userSpaceOnUse" x1="0" y1="270" x2="0" y2="346"><stop offset="0" stop-color="#D5CBBB"/><stop offset="1" stop-color="#D5CBBB" stop-opacity="0"/></linearGradient></defs>
-      <g transform="translate(0 52)"><path d="M102 0C102 16 96 24 78 30C54 38 30 44 26 72C23 112 40 152 44 204C46 246 34 292 32 380H208C206 292 194 246 196 204C200 152 217 112 214 72C210 44 186 38 162 30C144 24 138 16 138 0Z" fill="url(#tf)"/><path d="M102 0C102 16 96 24 78 30C54 38 30 44 26 72C23 112 40 152 44 204C46 246 34 292 32 380M208 380C206 292 194 246 196 204C200 152 217 112 214 72C210 44 186 38 162 30C144 24 138 16 138 0" fill="none" stroke="url(#ts)" stroke-width="1.5"/></g>
-      <circle cx="120" cy="36" r="31" fill="#F1ECE3" stroke="#D5CBBB" stroke-width="1.5"/>
-      <g fill="none" stroke="#D5CBBB" stroke-width="1.2" stroke-dasharray="3 3"><ellipse cx="94" cy="266" rx="11" ry="19" transform="rotate(-10 94 266)"/><ellipse cx="146" cy="266" rx="11" ry="19" transform="rotate(10 146 266)"/></g>
-      <ellipse class="org" data-o="0" cx="120" cy="42" rx="11.5" ry="8"/>
-      <path class="org" data-o="1" d="M120 96c-2-8-6-12-11-12-7 0-10 7-10 14 0 8 4 14 10 14 5 0 8-3 11-7 3 4 6 7 11 7 6 0 10-6 10-14 0-7-3-14-10-14-5 0-9 4-11 12z"/>
-      <path class="org" data-o="2" d="M100 293c0-8 9-12 18-11 13 1 25-4 39-6 10-1 17 2 17 6 0 5-7 7-16 7-13 1-24 6-38 9-11 2-20 0-20-5z"/>
-      <g class="org" data-o="3"><ellipse cx="102" cy="354" rx="12" ry="8"/><ellipse cx="138" cy="354" rx="12" ry="8"/></g>
-      <g class="ld" stroke="#D5CBBB" stroke-width=".8" fill="#0A8792"><path d="M174.9 31.8L131.4 39"/><circle cx="131.4" cy="39" r="1.6"/><path d="M63.1 102.8L100 99"/><circle cx="100" cy="99" r="1.6"/><path d="M186.8 299.6L173 290"/><circle cx="173" cy="290" r="1.6"/><path d="M182.8 355.7L150 355"/><circle cx="150" cy="355" r="1.6"/></g>
-    </svg>
-    <button class="gpin" type="button" data-z="0" style="left:77.5%;top:7.5%" aria-label="1 · Гипофиз"><span>1</span></button>
-    <button class="gpin" type="button" data-z="1" style="left:21.7%;top:26.0%" aria-label="2 · Щитовидная железа"><span>2</span></button>
-    <button class="gpin" type="button" data-z="2" style="left:81.7%;top:76.5%" aria-label="3 · Поджелудочная"><span>3</span></button>
-    <button class="gpin" type="button" data-z="3" style="left:80.8%;top:89.0%" aria-label="4 · Половые железы"><span>4</span></button>
-  </div>
-  <ul class="olist">
-    <li><button type="button" data-z="0"><i>1</i><span class="tx"><b>Гипофиз</b><small>цикл, овуляция, пролактин</small></span><svg class="ic"><use href="#i-right"/></svg></button></li>
-    <li><button type="button" data-z="1"><i>2</i><span class="tx"><b>Щитовидная и железо</b><small>усталость, зябкость, волосы</small></span><svg class="ic"><use href="#i-right"/></svg></button></li>
-    <li><button type="button" data-z="2"><i>3</i><span class="tx"><b>Поджелудочная</b><small>вес, сахар, инсулин</small></span><svg class="ic"><use href="#i-right"/></svg></button></li>
-    <li><button type="button" data-z="3"><i>4</i><span class="tx"><b>Половые железы</b><small>цикл у неё, сперма у него</small></span><svg class="ic"><use href="#i-right"/></svg></button></li>
-  </ul>
-  <details id="tests">
-    <summary><span><b>Все 10 анализов</b><small>ориентиры, как сдавать и «+ в список»</small></span></summary>
-    <div class="groupt">Щитовидная и железо</div>
-    <div class="stack" id="tg1"></div>
-    <div class="groupt">Обмен веществ и витамины</div>
-    <div class="stack" id="tg2"></div>
-    <div class="groupt">Цикл у неё, сперма у него</div>
-    <div class="stack" id="tg3"></div>
-    <p class="note"><strong>Как сдавать:</strong> утром, натощак, в спокойном состоянии - без тренировки и стресса накануне. Ей - в нужный день цикла.</p>
-  </details>
+<section class="wh" id="list"><div class="w">
+<div class="kk">Шаг 2 · ваш список</div>
+<h2 id="lh"><span id="ln">6</span> <span id="lw">анализов</span> до&nbsp;<em class="s">зачатия</em></h2>
+<div class="sum" id="sum" aria-live="polite"><h3 id="st"></h3><p id="sp"></p></div>
+<div class="acc" id="tests"></div>
+<div class="acts"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Разобрать мои анализы<i class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"/></svg></i></a><button class="ob" id="copy" type="button">Скопировать список<i class="ar"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.500A2.500 2.500 0 0 1 7.500 4H15"/></svg></i></button></div>
+<p class="fine">Ориентиры в&nbsp;списке&nbsp;- справочные. Границы норм различаются между лабораториями, смотрите на&nbsp;свой бланк.</p>
 </div></section>
 
-<section id="today" class="alt"><div class="w">
-  <div class="k">Шаг 4 из 5 · с чего начать</div>
-  <h2>Что делать уже сегодня - и чего <em class="s">не делать</em></h2>
-  <div class="fr y">
-    <small>Делать</small>
-    <ol class="steps">
-      <li><i>1</i><div><b>Ей - фолиевая кислота 400 мкг в день.</b>Начать минимум за месяц до зачатия и продолжать первые <span class="nw">2-3</span> месяца беременности.</div></li>
-      <li><i>2</i><div><b>Обоим - сон 7+ часов.</b>Неделя сна по 5 часов снижала тестостерон у молодых мужчин на <span class="nw">10-15</span>%.</div></li>
-      <li><i>3</i><div><b>Сдавать анализы правильно.</b>Когда сдавать каждый?
-        <div class="when" id="when" role="group" aria-label="Когда сдавать анализ">
-          <button type="button" data-w="thy" aria-pressed="false">ТТГ</button><button type="button" data-w="prl" aria-pressed="false">Пролактин</button><button type="button" data-w="lh" aria-pressed="false">ЛГ, ФСГ</button><button type="button" data-w="prog" aria-pressed="false">Прогестерон</button><button type="button" data-w="sperm" aria-pressed="false">Спермограмма</button><button type="button" data-w="tst" aria-pressed="false">Тестостерон</button>
-        </div>
-        <div class="binfo" id="winfo" aria-live="polite">Нажмите на анализ - подскажу, когда его сдавать.</div>
-      </div></li>
-    </ol>
-  </div>
-  <div class="fr n">
-    <small>Не делать</small>
-    <ul>
-      <li><b>Ждать год, если вам 35 или больше.</b>До 35 лет обследование начинают через 12 месяцев попыток, с 35 - через 6.</li>
-      <li><b>Йод и «бады для зачатия» без анализов.</b>Лишний йод сам может нарушить работу щитовидной.</li>
-      <li><b>Тестостерон и «бустеры» ему.</b>Гормон извне подавляет собственную выработку - и выработку спермы.</li>
-    </ul>
-  </div>
-</div></section>
-
-<section id="invite"><div class="w">
-  <div class="k">Шаг 5 из 5 · чек⁠-⁠ап</div>
-  <h2>Разберём ваши анализы до <em class="s">беременности</em></h2>
-  <p class="lead">Один и тот же ТТГ «в норме» значит разное - в зависимости от антител, ферритина, цикла и ваших планов.</p>
-
-  <div class="k sub-k">Что даёт чек⁠-⁠ап</div>
-  <ul class="pl gets-l">
-    <li><span class="ti"><svg class="ic"><use href="#i-list"/></svg></span><span class="tx"><b>Свой список анализов</b></span></li>
-    <li><span class="ti"><svg class="ic"><use href="#i-thy"/></svg></span><span class="tx"><b>Как работает ваша щитовидная</b></span></li>
-    <li><span class="ti"><svg class="ic"><use href="#i-drop"/></svg></span><span class="tx"><b>Железо, витамин D и фолат</b></span></li>
-    <li><span class="ti"><svg class="ic"><use href="#i-sugar"/></svg></span><span class="tx"><b>Сахар, инсулин и вес</b></span></li>
-  </ul>
-
+<section class="alt" id="map"><div class="w">
+<div class="kk">Где это в&nbsp;теле</div>
+<h2>Четыре железы, от&nbsp;которых зависит <em class="s">зачатие</em></h2>
+<p class="p">Нажмите на&nbsp;номер или на&nbsp;название.</p>
+<div class="mapw gw" id="mapw">
+<fieldset><legend class="skip">Схема для кого</legend><div class="seg lt"><input type="radio" name="sx" id="sx-w" value="w" checked><label for="sx-w">Она</label><input type="radio" name="sx" id="sx-m" value="m"><label for="sx-m">Он</label></div></fieldset>
+<svg class="bd" id="bd" viewBox="0 0 300 510" role="img" aria-label="Схема: гипофиз, щитовидная железа, поджелудочная железа, половые железы">
+<g class="sil"><path class="bw" d="M139 84L139 104C139 113 128 117 112 121C94 125 82 131 78 146C74 170 72 196 70 222C67 250 62 276 58 300C55 312 54 326 58 334C63 340 69 332 70 322C72 306 78 280 83 256C87 232 92 200 96 168C100 192 105 214 107 236C106 262 93 284 91 312C89 350 94 420 98 500L143 500C144 470 146 440 150 414C154 440 156 470 157 500L202 500C206 420 211 350 209 312C207 284 194 262 193 236C195 214 200 192 204 168C208 200 213 232 217 256C222 280 228 306 230 322C231 332 237 340 242 334C246 326 245 312 242 300C238 276 233 250 230 222C228 196 226 170 222 146C218 131 206 125 188 121C172 117 161 113 161 104L161 84Z"/><path class="bm" d="M137 84L137 104C137 114 124 117 106 121C86 125 73 132 69 148C65 172 63 198 61 224C58 252 54 278 50 302C47 314 46 328 50 336C55 342 61 334 62 324C64 308 70 282 75 258C80 234 86 202 90 170C94 196 101 222 104 248C104 272 100 292 99 316C98 354 100 420 102 500L143 500C144 470 146 442 150 418C154 442 156 470 157 500L198 500C200 420 202 354 201 316C200 292 196 272 196 248C199 222 206 196 210 170C214 202 220 234 225 258C230 282 236 308 238 324C239 334 245 342 250 336C254 328 253 314 250 302C246 278 242 252 239 224C237 198 235 172 231 148C227 132 214 125 194 121C176 117 163 114 163 104L163 84Z"/><path d="M150 14C128 14 118 32 118 52C118 72 130 91 150 91C170 91 182 72 182 52C182 32 172 14 150 14Z"/></g>
+<g class="ctx">
+<path d="M146 126C132 124 116 126 100 131M154 126C168 124 184 126 200 131"/>
+<path d="M146 93V128M154 93V128"/>
+<path d="M150 136V200"/>
+<path d="M112 150C110 172 110 190 114 204M188 150C190 172 190 190 186 204"/>
+<path d="M114 204C128 196 142 198 150 204C158 198 172 196 186 204"/>
+<path d="M116 206C130 200 150 202 162 208C158 220 142 228 122 228C116 222 114 214 116 206Z"/>
+<path d="M160 206C172 198 190 204 190 220C190 234 178 242 162 240C168 232 166 218 160 206Z"/>
+<circle cx="150" cy="292" r="1.6"/>
+<path class="bw" d="M108 318C120 332 180 332 192 318"/><path class="bm" d="M112 322C124 334 176 334 188 322"/>
+</g>
+<g class="org" data-z="0"><path d="M131 40C131 28 140 22 150 22C160 22 169 28 169 40C169 50 161 55 150 55C139 55 131 50 131 40Z" class="soft"/><path d="M150 23V54M138 30C142 34 142 40 137 44M162 30C158 34 158 40 163 44" class="soft"/><path d="M150 55V59"/><ellipse cx="150" cy="62.5" rx="4.2" ry="3.6" class="fill"/></g>
+<g class="org" data-z="1"><path class="fill" d="M146 100C142 98 139 102 139.500 108C140 114 143 118 146.500 116C148.500 115 151.500 115 153.500 116C157 118 160 114 160.500 108C161 102 158 98 154 100C153 104 147 104 146 100Z"/></g>
+<g class="org" data-z="2"><path class="fill" d="M127 247C126 239 135 235 144 238C156 242 170 236 183 231C189 229 191 234 187 237C175 245 161 252 147 252C140 256 128 255 127 247Z"/><path d="M134 244C144 246 160 244 180 235" class="soft"/></g>
+<g class="org bw" data-z="3"><path class="fill" d="M139 342C144 338 156 338 161 342C163 352 157 362 154 372H146C143 362 137 352 139 342Z"/><path d="M139 343C132 338 126 338 122 342M161 343C168 338 174 338 178 342"/><ellipse class="fill" cx="119" cy="347" rx="7" ry="5"/><ellipse class="fill" cx="181" cy="347" rx="7" ry="5"/></g>
+<g class="org bm" data-z="3"><path class="scr" d="M136 420C134 436 138 450 150 451C162 450 166 436 164 420C158 424 142 424 136 420Z"/><ellipse class="fill" cx="143.500" cy="436" rx="5.500" ry="8"/><ellipse class="fill" cx="156.500" cy="437" rx="5.500" ry="8"/><path d="M143 428C143 420 146 412 148 404M157 429C157 420 154 412 152 404" class="soft"/></g>
+<g class="pins">
+<g class="pin" data-z="0"><path d="M155 62H206"/><circle class="hit" cx="222" cy="62" r="22"/><circle cx="222" cy="62" r="14"/><text x="222" y="67">1</text></g>
+<g class="pin" data-z="1"><path d="M162 108H206"/><circle class="hit" cx="222" cy="108" r="22"/><circle cx="222" cy="108" r="14"/><text x="222" y="113">2</text></g>
+<g class="pin" data-z="2"><path d="M189 234L228 226"/><circle class="hit" cx="244" cy="224" r="22"/><circle cx="244" cy="224" r="14"/><text x="244" y="229">3</text></g>
+<g class="pin bw" data-z="3"><path d="M188 347H228"/><circle class="hit" cx="244" cy="347" r="22"/><circle cx="244" cy="347" r="14"/><text x="244" y="352">4</text></g>
+<g class="pin bm" data-z="3"><path d="M165 437H228"/><circle class="hit" cx="244" cy="437" r="22"/><circle cx="244" cy="437" r="14"/><text x="244" y="442">4</text></g>
+</g></svg>
 </div>
-<div class="band alt"><div class="w">
-  <div class="k sub-k">Трёхэтапный метаболический чек⁠-⁠ап</div>
-  <h3 class="h3b">От анкеты до <em class="s">определённости</em></h3>
-  <p class="sm" style="margin-top:6px">Zoom 1:1 · <span class="nw">60-90</span> минут</p>
-  <ol class="tl">
-    <li><div class="d">Этап 1</div><b>Анкета и список анализов</b><p>Короткая анкета на пару минут: как давно планируете, цикл, сон, лекарства, какие анализы уже сданы. По ней составлю персональный список анализов, а если есть свежие - посмотрю, чего не хватает.</p></li>
-    <li><div class="d">Этап 2</div><b>Разбор анализов со мной</b><p>Один на один в Zoom, <span class="nw">60-90</span> минут: разбираем цифры и находим, что стоит привести в порядок до зачатия.</p></li>
-    <li class="f"><div class="d">Этап 3</div><b>Ваш план</b><p>Персональный протокол на <span class="nw">8-12</span> недель: питание, образ жизни, закрытие дефицитов и <span class="nw">3-5</span> дней обратной связи.</p><figure class="shot"><div class="fade"><img src="img/proto2.webp?v=3" alt="Письмо с выводами по анализам, данные клиента скрыты" width="450" height="488" loading="lazy"></div><figcaption>Так выглядит письмо с выводами по вашим анализам. Данные клиента скрыты.</figcaption></figure></li>
-  </ol>
-
-  <div class="pc" id="pc">
-    <div class="pk">Итог</div>
-    <h3>У вас появляется <em class="s">определённость</em></h3>
-    <p>Больше никаких догадок. Вы знаете, что проверить, что привести в порядок и что делать каждый день до зачатия.</p>
-    <div class="rbar" role="img" aria-label="План на 8-12 недель"><i></i></div>
-    <div class="ticks" aria-hidden="true"><span>Нед. 1</span><span style="left:27.3%">4</span><span style="left:63.6%">8</span><span>12</span></div>
-    <ul>
-      <li><span class="st"><svg class="ic"><use href="#i-check"/></svg></span><span><b>Понятная картина</b> вместо «всё в норме»</span></li>
-      <li><span class="st"><svg class="ic"><use href="#i-check"/></svg></span><span><b>Чёткий план на <span class="nw">8-12</span> недель</b> - день за днём</span></li>
-      <li><span class="st"><svg class="ic"><use href="#i-check"/></svg></span><span><b>Вы готовитесь по плану</b>, а не наугад</span></li>
-    </ul>
-    <p class="pq">Это и есть главное, ради чего приходят на чек⁠-⁠ап.</p>
-  </div>
-  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="plan_form">Записаться на чек⁠-⁠ап</a></div>
-</div></div>
-<div class="w">
-
-
-  <div class="appeal" id="appeal">
-    <div class="lock au"><img src="img/logo.webp" alt="" width="44" height="44" loading="lazy"><span><b>Шынгыс Садык</b><small>Метаболическое здоровье</small></span></div>
-    <p>Если вы дочитали до сюда - скорее всего, <strong>этот вопрос для вас не теоретический.</strong></p>
-    <p>Вы читали списки анализов, слышали «всё в норме» и «просто расслабьтесь». А ясности так и не появилось.</p>
-    <p class="qt">Хорошая новость: многое из того, на что можно повлиять, видно в анализах. Нужно лишь правильно их прочитать - этим я и занимаюсь.</p>
-    <div class="k sub-k">Как я работаю</div>
-    <ol class="steps">
-      <li><i>1</i><div><b>Лично разберу ваши анализы</b><span>Сам, а не ассистент или шаблон.</span></div></li>
-      <li><i>2</i><div><b>Объясню простым языком</b><span>Что значит каждая цифра и почему «норма» - не всегда норма.</span></div></li>
-      <li><i>3</i><div><b>Только нужные анализы</b><span>Без лишних трат и «сдайте всё на всякий случай».</span></div></li>
-      <li><i>4</i><div><b>План, который можно начать в тот же день</b><span>Питание, сон и нагрузка под ваши анализы, без жёстких диет.</span></div></li>
-      <li><i>5</i><div><b>Не оставлю одних после чек⁠-⁠апа</b><span><span class="nw">3-5</span> дней на связи, чтобы ответить на вопросы.</span></div></li>
-    </ol>
-    <div class="k sub-k">Два формата на выбор</div>
-    <ol class="steps">
-      <li><i>1</i><div><b>Чек⁠-⁠ап</b><span>Если хотите разобраться полностью. Подробный опросник, список анализов под вас, разбор на час-полтора и письменный план на <span class="nw">8-12</span> недель.</span></div></li>
-      <li><i>2</i><div><b>Экспресс⁠-⁠консультация, 30 минут</b><span>Если анализы уже на руках и есть конкретный вопрос. Смотрим результаты и решаем, что делать дальше. Без опросника и письменного плана.</span></div></li>
-    </ol>
-    <p class="after">Первый шаг один - <strong>короткая анкета на 2 минуты.</strong> Я напишу вам сам, отвечу на вопросы и помогу выбрать формат.</p>
-    <p class="after">В неделю я беру не больше трёх чек⁠-⁠апов и трёх экспресс⁠-⁠консультаций, поэтому время назначаю по очереди заявок.</p>
-  </div>
-  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="invite_form">Оставить заявку</a><small>Короткая анкета, пара минут. Я напишу вам сам. Оба формата платные, стоимость зависит от формата.</small></div>
+<div class="zl" id="zl"></div>
+<div class="zp" id="zp" aria-live="polite"></div>
+<p class="fine">Железо, витамин&nbsp;D и&nbsp;фолат на&nbsp;схеме не&nbsp;показаны: это запасы всего организма, а&nbsp;не&nbsp;одна железа.</p>
 </div></section>
 
-<section id="sources" class="alt"><div class="w">
-  <details>
-    <summary>Источники (13)</summary>
-    <ol class="src">
-      <li>ВОЗ. Infertility prevalence estimates, <span class="nw">1990-2021</span>. 2023 - бесплодие в течение жизни у 17,5% взрослых, примерно 1 из 6</li>
-      <li>ASRM Practice Committee. Definition of infertility: a committee opinion. Fertil Steril 2023 - обследование через 12 месяцев попыток, если женщине меньше 35 лет, и через 6 месяцев, если 35 и больше</li>
-      <li>ACOG Practice Bulletin No. 200: Early pregnancy loss. Obstet Gynecol 2018;132:e197-e207 - ранняя потеря в 10% клинически подтверждённых беременностей; около 50% связаны с хромосомными аномалиями плода</li>
-      <li>US Preventive Services Task Force. Folic acid supplementation to prevent neural tube defects. JAMA 2023 - <span class="nw">0,4-0,8</span> мг в день; минимум за месяц до зачатия и первые <span class="nw">2-3</span> месяца беременности</li>
-      <li>Alexander E.K. и соавт. 2017 Guidelines of the American Thyroid Association for thyroid disease during pregnancy and the postpartum. Thyroid 2017;27:315-389; по обзору Maraka S. и соавт., J Endocr Soc 2018 - при лечении левотироксином цель ТТГ ниже 2,5 мЕд/л</li>
-      <li>Hollowell J.G. и соавт. Serum TSH, T4, and thyroid antibodies in the United States (NHANES III). J Clin Endocrinol Metab 2002;87:489-499</li>
-      <li>Holick M.F. и соавт. Evaluation, treatment, and prevention of vitamin D deficiency: Endocrine Society guideline. J Clin Endocrinol Metab 2011;96:1911-1930 - дефицит: 25(OH)D ниже 20 нг/мл (50 нмоль/л)</li>
-      <li>WHO laboratory manual for the examination and processing of human semen, 6th ed., 2021; Wang C. и соавт. Fertil Steril 2022;117:237-245 - 5-й процентиль у фертильных мужчин: концентрация 16 млн/мл, общая подвижность 42%; эти значения не разделяют фертильных и субфертильных мужчин</li>
-      <li>Bhasin S. и соавт. Testosterone therapy in men with hypogonadism: Endocrine Society guideline. J Clin Endocrinol Metab 2018;103:1715-1744 - утром натощак, низкий результат подтверждать повторно; тестостерон извне подавляет собственную выработку</li>
-      <li>Leproult R., Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. JAMA 2011;305:2173-2174 - снижение на <span class="nw">10-15</span>%</li>
-      <li>Teng W. и соавт. Effect of iodine intake on thyroid diseases in China. N Engl J Med 2006;354:2783-2793 - избыток йода повышает частоту гипотиреоза и аутоиммунного тиреоидита</li>
-      <li>Teede H.J. и соавт. International evidence-based guideline for PCOS 2023. J Clin Endocrinol Metab 2023;108:2447-2469; Matthews D.R. и соавт. Diabetologia 1985;28:412-419 - HOMA-IR = глюкоза × инсулин / 22,5</li>
-      <li>Ферритин: WHO guideline on use of ferritin concentrations, 2020. Видео и фото к самопроверке: Pexels (лицензия Pexels). Иконки и схема нарисованы для гида</li>
-    
-    </ol>
-  </details>
-  <footer>Просветительский материал, не медицинская рекомендация. Гид не заменяет очный приём. Не отменяйте и не меняйте дозу препарата самостоятельно. Границы норм различаются между лабораториями.<br><br>Шынгыс Садык · Метаболическое здоровье · @shynggys_health<br>© 2026 Шынгыс Садык. Копирование и распространение материалов без письменного разрешения автора запрещено.</footer>
+<section class="wh" id="why"><div class="w">
+<div class="kk">Почему заранее</div>
+<h2>К&nbsp;беременности готовятся <em class="s">двое</em></h2>
+<p class="p">На&nbsp;хромосомы повлиять нельзя. <mark>На&nbsp;железо, щитовидную, сахар и&nbsp;сон&nbsp;- можно</mark>, и&nbsp;проще это сделать до&nbsp;теста, чем после.</p>
+<div class="nums2"><div class="nb rv"><b>1 из 6</b><p>людей сталкивается с&nbsp;бесплодием в&nbsp;течение жизни</p><small>ВОЗ, 2023: около 17,5% взрослых</small></div><div class="nb rv"><b>~50%</b><p>ранних потерь связаны со&nbsp;случайными хромосомными ошибками</p><small>ACOG, 2018. Это не&nbsp;чья-то вина</small></div></div>
+<div class="gar rv"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M12 8v5M12 16.500v.01"/></svg><div><h3>Когда не&nbsp;стоит ждать</h3><ul><li>Пробуете год, а&nbsp;беременность не&nbsp;наступает</li><li>Вам 35 или больше, и&nbsp;пробуете уже полгода</li><li>Нет месячных больше 3&nbsp;месяцев, и&nbsp;это не&nbsp;беременность</li><li>Две потери беременности подряд</li></ul><p>Есть хотя&nbsp;бы один пункт? Это повод идти к&nbsp;репродуктологу, не&nbsp;откладывая. Обмен веществ можно разбирать параллельно.</p></div></div>
 </div></section>
+
+<section class="alt" id="today"><div class="w">
+<div class="kk">С&nbsp;чего начать</div>
+<h2>Что сделать уже <em class="s">сегодня</em></h2>
+<div class="st">
+<div class="rv"><div class="icr"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.500" y="8" width="17" height="8" rx="4"/><path d="M12 8v8"/></svg></span><i class="ln"></i></div><div class="kk">Ей</div><h3>Фолиевая кислота 400&nbsp;мкг в&nbsp;день</h3><p>Начать минимум за&nbsp;месяц до&nbsp;зачатия и&nbsp;продолжать первые <span class="nw">2-3</span>&nbsp;месяца беременности.</p></div>
+<div class="rv"><div class="icr"><span class="ic"><svg viewBox="0 0 24 24"><path d="M19 14.500A7.500 7.500 0 0 1 9.500 5 7.500 7.500 0 1 0 19 14.500z"/></svg></span><i class="ln"></i></div><div class="kk">Обоим</div><h3>Сон 7&nbsp;часов и&nbsp;больше</h3><p>Неделя сна по&nbsp;5&nbsp;часов снижала тестостерон у&nbsp;молодых мужчин на&nbsp;<span class="nw">10-15%</span>.</p></div>
+<div class="rv"><div class="icr"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><i class="ln"></i></div><div class="kk">Обоим</div><h3>Сдавать анализы в&nbsp;правильный день</h3><p>Часть гормонов привязана к&nbsp;дню цикла и&nbsp;времени суток. В&nbsp;<a href="#list" style="color:var(--ac);text-decoration:underline;text-underline-offset:3px">вашем списке</a> у&nbsp;каждого анализа написано, когда его сдавать.</p></div>
+</div>
+<div class="no rv"><div class="kk">Чего не&nbsp;делать</div><ul>
+<li><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span><b>Ждать год, если вам 35 или больше</b>До&nbsp;35&nbsp;лет обследование начинают через 12&nbsp;месяцев попыток, с&nbsp;35&nbsp;- через&nbsp;6.</span></li>
+<li><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span><b>Пить йод и&nbsp;«бады для зачатия» без анализов</b>Лишний йод сам может нарушить работу щитовидной.</span></li>
+<li><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><span><b>Начинать тестостерон и&nbsp;«бустеры» ему</b>Гормон извне подавляет собственную выработку&nbsp;- и&nbsp;выработку спермы.</span></li>
+</ul></div>
+</div></section>
+
+<section class="tars" id="formats"><div class="w">
+<div class="kk">Разбор со&nbsp;мной</div>
+<h2>Выберите <em class="s">формат</em></h2>
+<p class="p">Одна и&nbsp;та&nbsp;же цифра значит разное&nbsp;- в&nbsp;зависимости от&nbsp;остальных анализов, цикла и&nbsp;ваших планов. Это я&nbsp;разбираю лично.</p>
+<div class="b5 rv"><span class="n">3</span><div><div class="kk">Мест в&nbsp;неделю</div><p>Беру не&nbsp;больше трёх чек-апов и&nbsp;трёх экспресс-консультаций в&nbsp;неделю. Время назначаю по&nbsp;очереди заявок.</p></div></div>
+<article class="tf rec rv"><span class="tag">Полный разбор</span><h3>Чек-ап</h3><p class="d">Если хотите разобраться полностью: пробуете дольше полугода, была потеря или много совпадений в&nbsp;самопроверке.</p><div class="inc">Как проходит:</div><ul>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Подробный опросник и&nbsp;список анализов под вас</span></li>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Разбор один на&nbsp;один в&nbsp;Zoom, час-полтора</span></li>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Письменный план на&nbsp;<span class="nw">8-12</span> недель: питание, образ жизни, закрытие дефицитов</span></li>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span><span class="nw">3-5</span> дней на&nbsp;связи после разбора</span></li></ul>
+<a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Оставить заявку<i class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"/></svg></i></a></article>
+<article class="tf rv"><h3>Экспресс-консультация</h3><p class="d">30&nbsp;минут. Если анализы уже на&nbsp;руках и&nbsp;есть конкретный вопрос.</p><div class="inc">Как проходит:</div><ul>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Смотрим ваши результаты</span></li>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Отвечаю на&nbsp;вопросы и&nbsp;говорю, что делать дальше</span></li>
+<li><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><span>Без опросника и&nbsp;письменного плана</span></li></ul>
+<a class="ob" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Оставить заявку<i class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"/></svg></i></a></article>
+<p class="fine">Первый шаг один&nbsp;- короткая анкета на&nbsp;пару минут. Я&nbsp;напишу вам сам и&nbsp;помогу выбрать формат. Оба формата платные, стоимость зависит от&nbsp;формата.</p>
+</div></section>
+
+<section class="alt" id="author"><div class="w">
+<div class="kk">Автор</div>
+<h2>Кто разбирает <em class="s">анализы</em></h2>
+<div class="au"><img src="img/author_h.webp" alt="Шынгыс Садык" loading="lazy" width="1000" height="1528"><div class="in"><h3>Шынгыс Садык</h3><p class="r">Специалист в&nbsp;метаболическом здоровье, дипломированный химик</p><div class="nums"><div><b>1 000+</b><span>консультаций</span></div><div><b>3 года</b><span>практики</span></div><div><b>190 тыс.</b><span>аудитория</span></div></div><div class="edu"><img src="img/nu_logo_c.svg" alt="Назарбаев Университет" width="186" height="47"><span>Университет №&nbsp;1 в&nbsp;Центральной Азии и&nbsp;СНГ, рейтинг THE 2027</span></div></div></div>
+</div></section>
+
+<section class="wh" id="faq"><div class="w">
+<div class="kk">Вопросы</div>
+<h2>Частые <em class="s">вопросы</em></h2>
+<details class="q"><summary>Гид заменяет врача?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Нет. Гид и&nbsp;разбор анализов не&nbsp;заменяют очный приём. Если беременность не&nbsp;наступает год, а&nbsp;с&nbsp;35&nbsp;лет&nbsp;- полгода, идите к&nbsp;репродуктологу, а&nbsp;обмен веществ разбирайте параллельно.</p></details>
+<details class="q"><summary>Вы обещаете беременность?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Нет, этого не&nbsp;может обещать никто. Моя задача&nbsp;- найти и&nbsp;помочь привести в&nbsp;порядок то, что видно в&nbsp;анализах и&nbsp;на&nbsp;что можно повлиять.</p></details>
+<details class="q"><summary>Нужно сдавать всё сразу?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Нет. Часть анализов привязана к&nbsp;дню цикла, поэтому за&nbsp;один визит всё сдать не&nbsp;получится. Начните с&nbsp;тех, что можно сдать в&nbsp;любой день.</p></details>
+<details class="q"><summary>Зачем сдавать анализы ему?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Зачатие зависит от&nbsp;двоих. Спермограмма&nbsp;- базовый анализ, который стоит сделать в&nbsp;начале, а&nbsp;не&nbsp;после года попыток.</p></details>
+<details class="q"><summary>Сколько стоит разбор?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Оба формата платные, стоимость зависит от&nbsp;формата. Напишу её в&nbsp;ответ на&nbsp;анкету, до&nbsp;любых оплат.</p></details>
+<details class="q"><summary>Как быстро вы ответите?<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Я&nbsp;отвечаю на&nbsp;анкеты сам. В&nbsp;неделю беру три чек-апа и&nbsp;три экспресс-консультации, поэтому время назначаю по&nbsp;очереди заявок.</p></details>
+<details class="q"><summary>Источники (13)<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><ol>
+<li>ВОЗ. Infertility prevalence estimates, 1990-2021. 2023&nbsp;- бесплодие в&nbsp;течение жизни у&nbsp;17,5% взрослых, примерно 1&nbsp;из&nbsp;6</li>
+<li>ASRM Practice Committee. Definition of infertility: a committee opinion. Fertil Steril 2023&nbsp;- обследование через 12&nbsp;месяцев попыток, если женщине меньше 35&nbsp;лет, и&nbsp;через 6&nbsp;месяцев, если 35 и&nbsp;больше</li>
+<li>ACOG Practice Bulletin No.&nbsp;200: Early pregnancy loss. Obstet Gynecol 2018;132:e197-e207&nbsp;- ранняя потеря в&nbsp;10% клинически подтверждённых беременностей; около 50% связаны с&nbsp;хромосомными аномалиями плода</li>
+<li>US Preventive Services Task Force. Folic acid supplementation to prevent neural tube defects. JAMA 2023&nbsp;- 0,4-0,8&nbsp;мг в&nbsp;день; минимум за&nbsp;месяц до&nbsp;зачатия и&nbsp;первые 2-3&nbsp;месяца беременности</li>
+<li>Alexander E.K. и&nbsp;соавт. 2017 Guidelines of the American Thyroid Association for thyroid disease during pregnancy and the postpartum. Thyroid 2017;27:315-389; по&nbsp;обзору Maraka S. и&nbsp;соавт., J Endocr Soc 2018&nbsp;- при лечении левотироксином цель ТТГ ниже 2,5&nbsp;мЕд/л</li>
+<li>Hollowell J.G. и&nbsp;соавт. Serum TSH, T4, and thyroid antibodies in the United States (NHANES III). J Clin Endocrinol Metab 2002;87:489-499</li>
+<li>Holick M.F. и&nbsp;соавт. Evaluation, treatment, and prevention of vitamin D deficiency: Endocrine Society guideline. J Clin Endocrinol Metab 2011;96:1911-1930&nbsp;- дефицит: 25(OH)D ниже 20&nbsp;нг/мл (50&nbsp;нмоль/л)</li>
+<li>WHO laboratory manual for the examination and processing of human semen, 6th ed., 2021; Wang C. и&nbsp;соавт. Fertil Steril 2022;117:237-245&nbsp;- 5-й процентиль у&nbsp;фертильных мужчин: концентрация 16&nbsp;млн/мл, общая подвижность 42%; эти значения не&nbsp;разделяют фертильных и&nbsp;субфертильных мужчин</li>
+<li>Bhasin S. и&nbsp;соавт. Testosterone therapy in men with hypogonadism: Endocrine Society guideline. J Clin Endocrinol Metab 2018;103:1715-1744&nbsp;- утром натощак, низкий результат подтверждать повторно; тестостерон извне подавляет собственную выработку</li>
+<li>Leproult R., Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. JAMA 2011;305:2173-2174&nbsp;- снижение на&nbsp;10-15%</li>
+<li>Teng W. и&nbsp;соавт. Effect of iodine intake on thyroid diseases in China. N Engl J Med 2006;354:2783-2793&nbsp;- избыток йода повышает частоту гипотиреоза и&nbsp;аутоиммунного тиреоидита</li>
+<li>Teede H.J. и&nbsp;соавт. International evidence-based guideline for PCOS 2023. J Clin Endocrinol Metab 2023;108:2447-2469; Matthews D.R. и&nbsp;соавт. Diabetologia 1985;28:412-419&nbsp;- HOMA-IR = глюкоза × инсулин / 22,5</li>
+<li>WHO guideline on use of ferritin concentrations to assess iron status in individuals and populations, 2020</li>
+</ol></details>
+</div></section>
+
+<section style="padding-top:8px" class="wh"><div class="w"><div class="fin rv"><div class="kk">Первый шаг</div><h2>Короткая <em class="s">анкета</em></h2><p>Пара минут. Я&nbsp;напишу вам сам, отвечу на&nbsp;вопросы и&nbsp;помогу выбрать формат.</p><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Оставить заявку<i class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"/></svg></i></a></div></div></section>
 </main>
-
-<div class="bar" id="sticky"><div class="in"><button class="fab" id="fab" type="button" aria-label="Открыть мой список анализов"><svg class="ic"><use href="#i-list"/></svg><b id="fabn">0</b></button><div class="bi" id="stickyT"><b>Чек⁠-⁠ап</b><span>Разбор анализов до зачатия</span></div><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="sticky_form">Записаться</a></div></div>
-
-<div class="scrim" id="scrim"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
-  <div class="grab"></div>
-  <div class="sh-h"><h3 id="shTitle"></h3><button class="x-btn" id="shClose" type="button" aria-label="Закрыть"><svg class="ic"><use href="#i-x"/></svg></button></div>
-  <div id="shBody"></div>
-</div>
+<footer><div class="w"><b class="fn">Шынгыс Садык · Метаболическое здоровье</b><p>Просветительский материал, не&nbsp;медицинская рекомендация. Гид не&nbsp;заменяет очный приём. Не&nbsp;отменяйте и&nbsp;не&nbsp;меняйте дозу препаратов самостоятельно. Границы норм различаются между лабораториями.</p><p>© 2026 Шынгыс Садык · @shynggys_health. Копирование и&nbsp;распространение материалов без письменного разрешения автора запрещено.</p></div></footer>
+<div class="dock" id="dock"><div class="in"><a class="l" href="#list"><b id="dn">Мой список · 6</b>посмотреть анализы</a><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer">Заявка<i class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"/></svg></i></a></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script>
 (()=>{if(window.top!==window.self){try{window.top.location.replace(window.self.location.href)}catch(e){document.documentElement.style.display='none'}}})();
 (()=>{
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const FORM='https://forms.gle/igVPeinj4NKTAGSYA';
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const buzz=()=>{try{if(navigator.vibrate&&navigator.userActivation&&navigator.userActivation.hasBeenActive)navigator.vibrate(8)}catch(e){}};
-// No persistence: every visit starts clean (quiz at the start, empty list). Old saved data is wiped.
-try{['ans','list'].forEach(k=>{localStorage.removeItem('zhkt_'+k);localStorage.removeItem('horm_'+k)})}catch(e){}
-const store={get(k,d){return d},set(){}};
-// Analytics hook: plug Yandex Metrica / GA later
-window.track=(ev,data)=>{try{if(window.ym&&window.YM_ID)ym(window.YM_ID,'reachGoal',ev,data);if(window.gtag)gtag('event',ev,data||{});console.log('[track]',ev,data||'')}catch(e){}};
-document.addEventListener('click',e=>{const a=e.target.closest('[data-ev]');if(a)track(a.dataset.ev)});
-const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.toggle('top',!!sheetMode);el.classList.toggle('bar-on',$('#sticky').classList.contains('on'));el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)};
-const ICO=n=>'<svg class="ic"><use href="#i-'+n+'"/></svg>';
-
-// Brand lockup (МГ): name line fitted to the subtitle width, trailing letter-spacing excluded on both lines
-const fit=()=>$$('.lock').forEach(l=>{const b=l.querySelector('b'),m=l.querySelector('small');if(!b||!m)return;
-  const w=el=>el.getBoundingClientRect().width-(parseFloat(getComputedStyle(el).letterSpacing)||0);
-  b.style.fontSize='16px';for(let i=0;i<3;i++){const k=w(m)/w(b);if(!(k>0))break;b.style.fontSize=(parseFloat(b.style.fontSize)*k).toFixed(2)+'px'}});
-(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
-
-// Section nav + cabinet-style progress («Раздел N из 5 · осталось ~N мин»); bottom bar show/hide
-const secs=['quiz','why','map','today','invite'].map(id=>document.getElementById(id));
-const chips=$('#chips'),chipA=$$('#chips a');let cur=null;
-const setChip=id=>{if(id===cur)return;cur=id;chipA.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on)chips.scrollTo({left:a.offsetLeft-chips.clientWidth/2+a.offsetWidth/2})})};
-const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setChip(e.target.id)}),{rootMargin:'-45% 0px -50% 0px'});secs.forEach(x=>sio.observe(x));
-const nav=$('#nav'),stk=$('#sticky'),quizEl=$('#quiz'),pbar=$('#pbar'),pTxt=$('#pTxt');
-new IntersectionObserver(([e])=>nav.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('.hero'));
-let ticking=false;
-const onScroll=()=>{ticking=false;const h=document.documentElement,mid=innerHeight*.5;let c=0,tot=0;
-  secs.forEach((x,i)=>{const r=x.getBoundingClientRect();let f=(mid-r.top)/r.height;f=f<0?0:f>1?1:f;if(r.top<mid)c=i;tot+=f});
-  pbar.style.width=(Math.min(1,h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight))*100).toFixed(1)+'%';const m=Math.max(1,Math.ceil(6*(1-tot/5)));
-  const end=tot>=4.9;pTxt.textContent=(c+1)+' из 5 · '+(end?'конец':'~'+m+' мин');pTxt.setAttribute('aria-label','Раздел '+(c+1)+' из 5 · '+(end?'вы дочитали до конца':'осталось ~'+m+' мин'));
-  // bottom bar never sits over the quiz answer buttons: only after the result, past the quiz, or with a list away from the quiz
-  const q=quizEl.getBoundingClientRect(),done=$('#qres').classList.contains('on');
-  stk.classList.toggle('on',q.bottom<0||done&&q.top<innerHeight*.5||list.size>0&&h.scrollTop>400&&q.top>innerHeight)};
-addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(onScroll)},{passive:true});
-
-// QUIZ (gender picker first: 6 common questions + 2 gender-specific)
-const QC=[['Пробуете дольше 6 месяцев, а беременность не наступает','Без контрацепции, регулярно - и пока без результата',['thy','fer','vitd','homa','lh','sperm']],['Усталость не проходит даже после сна','Сил нет с утра, к обеду - ещё меньше',['fer','thy','vitd']],['Мёрзнете, когда другим нормально','Холодные руки и ноги, хочется укутаться',['thy','fer']],['Вес заметно выше или ниже нормы','Или сильно менялся за последний год',['homa','thy']],['Волосы выпадают сильнее обычного','Больше волос на расчёске и в душе',['fer','thy','vitd']],['Была замершая беременность или выкидыш','Хотя бы один раз',['thy','fol','vitd','homa'],'У партнёрши была замершая беременность или выкидыш']];
-const QG={w:[['Цикл нерегулярный или с задержками','Трудно предсказать, когда начнутся месячные',['lh','prog','prl','homa'],'qw7'],['Акне или лишние волосы','Высыпания на подбородке, волосы на лице или животе',['homa','lh'],'qw8']],
-          m:[['Живот растёт, мышцы уходят','Тренируетесь как раньше, а форма хуже',['tst','homa','sperm'],'qm8'],['Желание близости снизилось','Утренние эрекции стали реже',['tst','sperm'],'qm7']]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+const PLUS='<span class="pm"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>';
+const CHECK='<span class="bx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></span>';
+// tests: who (w/m/undefined = both), title, reference line, why, when
+const T={
+ thy:{t:'ТТГ + Т4 свободный + АТ-ТПО',r:'ТТГ обычно 0,4-4,0 мЕд/л, по бланку лаборатории',p:'Щитовидную проверяют до зачатия, а не после. Антитела к ТПО могут быть повышены годами, пока ТТГ ещё в норме. Если вы принимаете левотироксин, цель до зачатия - ТТГ ниже 2,5 мЕд/л.',w:'Утром, в любой день цикла. Если пьёте биотин, предупредите лабораторию.'},
+ fer:{t:'Ферритин + общий анализ крови',r:'дефицит: ферритин ниже 30 нг/мл',p:'Показывает запасы железа. Их дефицит сам по себе даёт усталость, зябкость и выпадение волос. Восполнить запасы проще до беременности, чем во время.',w:'Утром натощак, в любой день цикла.'},
+ homa:{t:'Глюкоза + инсулин натощак',r:'HOMA-IR = глюкоза × инсулин / 22,5',p:'Показывает инсулинорезистентность. Она часто стоит за набором веса и тягой к сладкому, а у женщин - за акне и нерегулярным циклом при СПКЯ.',w:'Строго натощак, утром.'},
+ vitd:{t:'Витамин D (25-OH)',r:'дефицит: ниже 20 нг/мл (50 нмоль/л)',p:'Дозу подбирают по цифре в анализе, а не «на всякий случай».',w:'В любой день цикла.'},
+ fol:{t:'Фолат + витамин B12',r:'фолиевая кислота 400 мкг в день - каждой, кто планирует',p:'Фолиевую кислоту начинают минимум за месяц до зачатия и продолжают первые 2-3 месяца беременности. Анализ показывает, с каким запасом вы стартуете.',w:'Утром натощак, в любой день цикла.'},
+ prl:{g:'w',t:'Пролактин',r:'утром, в спокойном состоянии',p:'Гормон гипофиза. Высокий пролактин может сбивать цикл и овуляцию. Стресс при заборе крови даёт ложно высокую цифру.',w:'Утром, после спокойного сна, без стресса и тренировки накануне.'},
+ lh:{g:'w',t:'ЛГ, ФСГ, эстрадиол',r:'на 2-5 день цикла',p:'Показывают, как гипофиз управляет яичниками. Помогают понять причину нерегулярного цикла.',w:'На 2-5 день цикла. Первый день - начало месячных.'},
+ prog:{g:'w',t:'Прогестерон',r:'примерно за 7 дней до месячных',p:'Показывает, была ли овуляция. Сданный в другой день, он почти ничего не скажет.',w:'Примерно за 7 дней до месячных: при цикле 28 дней это около 21 дня.'},
+ sperm:{g:'m',t:'Спермограмма',r:'ориентир ВОЗ: концентрация от 16 млн/мл, подвижность от 42%',p:'Базовый анализ для него. Эти цифры - ориентир, а не черта между «может» и «не может»: результат читают вместе с остальной картиной.',w:'После нескольких дней воздержания, точный срок назовёт лаборатория.'},
+ tst:{g:'m',t:'Тестостерон общий + ГСПГ',r:'утром натощак, низкий результат пересдать',p:'Низкий результат подтверждают повторным анализом. Тестостерон извне подавляет собственную выработку - при планировании его не начинают «для энергии».',w:'Утром, натощак. Низкий результат - пересдать ещё раз.'}};
+const ORDER=['thy','fer','vitd','fol','homa','prl','lh','prog','sperm','tst'];
 const BASE=['thy','fer','vitd','fol','homa','sperm'];
-let G=null,lastG=null,Q=[];
-const setG=g=>{G=g;lastG=g;const im=['q5','q1'+g,'q2','q3','q4','q6'];Q=QC.map((q,i)=>[g==='m'&&q[3]?q[3]:q[0],q[1],q[2],im[i]]).concat(QG[g])};
-let qi=0,ans=store.get('ans',[]);
-const slide=$('#qslide'),qans=$('#qans');
-const FACT={2:()=>['Знали ли вы?','Щитовидную проверяют до зачатия, а не после. Если вы принимаете левотироксин, цель по ТТГ строже обычной нормы: ниже 2,5 мЕд/л (ATA, 2017).','thy'],
-            5:()=>['Важно знать','Ранняя потеря случается примерно в 10% подтверждённых беременностей. Около половины таких потерь связаны со случайными хромосомными ошибками (ACOG, 2018). Это не чья-то вина.',G==='w'?'female':'male']};
-let factShown={};
-const qHTML=(n,t,d,img)=>(img?'<img class="qimg" src="img/'+img+'.webp?v=1" alt="" width="720" height="405" decoding="async">':'<div class="qimg"></div>')+'<div class="k qk">Вопрос '+n+'</div><h3>'+t+'?</h3><p class="qd">'+d+'</p>';
-// lock the card height to the tallest question (both genders) so Да/Нет never move between questions, facts, the gender step and the analysing step
-function lockH(){if(lockH._w===innerWidth)return;lockH._w=innerWidth;const r=$('#qrun'),keep=slide.innerHTML,kh=qans.hidden;
-  r.style.minHeight='';qans.hidden=false;let mx=0;
-  QC.concat(QG.w,QG.m).forEach(q=>{slide.innerHTML=qHTML(8,q[0],q[1]);mx=Math.max(mx,r.offsetHeight)});
-  slide.innerHTML=keep;qans.hidden=kh;r.style.minHeight=mx+'px'}
-function renderG(){G=null;lockH();
-  slide.innerHTML='<div class="gsel"><div class="gpad" aria-hidden="true">'+ICO('female')+ICO('male')+'</div><div class="k qk">Сначала</div><h3>Для кого проверка?</h3><p class="qd">2 вопроса из 8 отличаются для женщин и мужчин</p><div class="gbtns" role="group" aria-label="Для кого проверка"><button type="button" data-g="w"'+(lastG==='w'?' class="on"':'')+'>'+ICO('female')+'Я женщина</button><button type="button" data-g="m"'+(lastG==='m'?' class="on"':'')+'>'+ICO('male')+'Я мужчина</button></div></div>';
-  qans.hidden=true;$('#qback').disabled=true;$('#qcount').textContent='Старт';$('#qbar').style.width='0%';$('#qrun').style.display='';$('#qres').classList.remove('on');
-  slide.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{buzz();setG(b.dataset.g);track('quiz_gender',{g:G});qi=0;renderQ()});}
-function renderQ(){ if(!G)return renderG(); if(qi>=Q.length)return analyzing();
-  lockH();
-  if(FACT[qi]&&!factShown[qi]){factShown[qi]=1;return renderFact(qi)}
-  qans.hidden=false;
-  slide.innerHTML=qHTML(qi+1,Q[qi][0],Q[qi][1],Q[qi][3]);
-  $('#qcount').textContent=(qi+1)+' из '+Q.length;$('#qbar').style.width=((qi+1)/Q.length*100)+'%';$('#qback').disabled=false;
-  $('#qrun').style.display='';$('#qres').classList.remove('on'); }
-function renderFact(i){const f=FACT[i]();
-  slide.innerHTML='<div class="fact"><span class="ti">'+ICO(f[2])+'</span><div class="k qk">'+f[0]+'</div><p>'+f[1]+'</p><button class="btn" id="qnext" type="button">Дальше '+ICO('arrow')+'</button></div>';
-  qans.hidden=true;$('#qnext').onclick=()=>{buzz();renderQ()};}
-function analyzing(){$('#qbar').style.width='100%';qans.hidden=true;$('#qback').disabled=true;$('#qcount').textContent='Готово';
-  if(reduce)return showRes();
-  const st=['Сверяю ответы с картой','Подбираю анализы под ваши сигналы','Готовлю вывод'];
-  slide.innerHTML='<div class="anl"><ul>'+st.map(s=>'<li><span class="st">'+ICO('check')+'</span>'+s+'</li>').join('')+'</ul></div>';
-  const li=slide.querySelectorAll('li');li.forEach((l,i)=>setTimeout(()=>l.classList.add('ok'),150+i*250));
-  setTimeout(showRes,900);}
-// question photos load only after the first answer
-function answer(v){buzz();ans[qi]=v;store.set('ans',ans);if(qi===0)track('quiz_started');if(answer._pre!==G){answer._pre=G;Q.forEach(q=>{const im=new Image();im.src='img/'+q[3]+'.webp?v=1'})}qi++;renderQ()}
-$('#qyes').onclick=()=>answer(1);$('#qno').onclick=()=>answer(0);
-$('#qback').onclick=()=>{if(qi>0){qi--;renderQ()}else if(G){renderG()}};
-$('#qagain').onclick=()=>{ans=[];store.set('ans',ans);qi=0;factShown={};renderG();updSticky(null);quizEl.scrollIntoView();onScroll()};
-const forG=id=>!(byId[id].w&&G==='m')&&!(byId[id].m&&G==='w');
-function showRes(){ const n=ans.filter(Boolean).length;$('#qbar').style.width='100%';$('#qrun').style.display='none';qans.hidden=false;const r=$('#qres');r.classList.add('on');
-  $('#rnum').textContent=n;$('#rbar').style.width=(n/8*100)+'%';$('#score').setAttribute('aria-label','Совпало '+n+' из 8');
-  const loss=!!ans[5],trying=!!ans[0],hi=n>=3||loss||trying;
-  $('#rtitle').textContent=loss?'Сначала главное: в ранней потере чаще всего никто не виноват':trying?'Полгода и больше - повод проверить обоих':hi?'Совпало '+n+' - есть что проверить до зачатия':(n===0?'Сигналов нет - хорошая стартовая позиция':'Совпало немного - уже хорошо');
-  $('#rtext').textContent=loss?'Около половины ранних потерь связаны со случайными хромосомными ошибками. При этом есть показатели, которые можно проверить и привести в порядок до следующей попытки - они в списке ниже.':trying?'Список ниже - это обмен веществ: то, что влияет на цикл, овуляцию и выработку спермы. Если пробуете уже год, а с 35 лет - полгода, параллельно идите к репродуктологу.':hi?'Усталость, вес, волосы и цикл часто имеют общую причину. Её проще найти и убрать до беременности, чем во время.':'Базовый список анализов всё равно стоит сдать до зачатия - обоим. Он ниже.';
-  const m=Q.filter((q,i)=>ans[i]);
-  $('#rmatched').innerHTML=m.length?'<ul class="pl">'+m.map(q=>'<li><span class="st on">'+ICO('check')+'</span><span>'+q[0]+'</span></li>').join('')+'</ul>':'';
-  let rec=[...new Set(Q.flatMap((q,i)=>ans[i]?q[2]:[]))].filter(forG);const base=!rec.length;if(base)rec=BASE.filter(forG);
-  $('#rrec').innerHTML='<div class="rec"><div class="k">'+(base?'Базовый список до зачатия':'Анализы под ваши ответы')+'</div><ol class="steps">'+rec.map((id,i)=>'<li><i>'+(i+1)+'</i><span>'+byId[id].t+'</span></li>').join('')+'</ol><button class="btn ghost" id="addAll" type="button">'+ICO('plus')+'Добавить все в мой список</button></div>';
-  const aa=$('#addAll');aa&&(aa.onclick=()=>{buzz();rec.forEach(id=>list.add(id));store.set('list',[...list]);syncList();onScroll();toast('Добавлено: '+rec.length+' ✓');track('list_add_all',{n:rec.length})});
-  const cta=$('#rcta');cta.className='btn'+(hi?'':' ghost');cta.textContent=hi?'Разобрать мой случай':'Задать вопрос через анкету';
-  track(hi?'quiz_3plus':'quiz_low',{n,g:G,loss,trying});updSticky(n,hi);onScroll(); }
-function updSticky(n,hi){ $('#stickyT').innerHTML= n==null?'<b>Чек⁠-⁠ап</b><span>Разбор анализов до зачатия</span>': hi?'<b>Совпало '+n+' из 8</b><span>Разберём вместе?</span>':'<b>Есть вопросы?</b><span>Отвечу лично</span>'; }
-const initQuiz=()=>{renderG()};
-
-// TESTS data
-const T=[
- {g:1,id:'thy',ic:'thy',t:'ТТГ + Т4 свободный + АТ-ТПО',thr:'ТТГ обычно <span class="nw">0,4-4,0</span> мЕд/л · по бланку лаборатории',p:'Щитовидную проверяют до зачатия, а не после. Антитела к ТПО могут быть повышены годами, пока ТТГ ещё в норме. Если вы принимаете левотироксин, цель до зачатия - ТТГ ниже 2,5 мЕд/л.',L:'ТТГ + Т4 свободный + антитела к ТПО'},
- {g:1,id:'fer',ic:'drop',t:'Ферритин + общий анализ крови',thr:'дефицит: ферритин < 30 нг/мл',p:'Показывает запасы железа. Их дефицит сам по себе даёт усталость, зябкость и выпадение волос. Восполнить запасы проще до беременности, чем во время.',L:'Ферритин + общий анализ крови'},
- {g:2,id:'homa',ic:'sugar',t:'Глюкоза + инсулин натощак',thr:'HOMA-IR = глюкоза × инсулин / 22,5',p:'Показывает инсулинорезистентность. Она часто стоит за набором веса и тягой к сладкому, а у женщин - за акне и нерегулярным циклом при СПКЯ.',L:'Глюкоза + инсулин натощак (HOMA-IR)'},
- {g:2,id:'vitd',ic:'moon',t:'Витамин D (25-OH)',thr:'дефицит: ниже 20 нг/мл (50 нмоль/л)',p:'Сдаётся в любой день цикла. Дозу подбирают по цифре в анализе, а не «на всякий случай».',L:'Витамин D (25-OH)'},
- {g:2,id:'fol',ic:'mol',t:'Фолат + витамин B12',thr:'фолиевая кислота 400 мкг в день - каждой, кто планирует',p:'Фолиевую кислоту начинают минимум за месяц до зачатия и продолжают первые <span class="nw">2-3</span> месяца беременности. Анализ показывает, с каким запасом вы стартуете.',L:'Фолат + витамин B12'},
- {g:3,id:'prl',ic:'head',w:1,t:'Пролактин',thr:'утром, в спокойном состоянии',p:'Гормон гипофиза. Высокий пролактин может сбивать цикл и овуляцию. Стресс при заборе крови даёт ложно высокую цифру.',L:'Пролактин'},
- {g:3,id:'lh',ic:'female',w:1,t:'ЛГ, ФСГ, эстрадиол',thr:'на <span class="nw">2-5</span> день цикла',p:'Показывают, как гипофиз управляет яичниками. Помогают понять причину нерегулярного цикла.',L:'ЛГ, ФСГ, эстрадиол (2-5 день цикла)'},
- {g:3,id:'prog',ic:'female',w:1,t:'Прогестерон',thr:'примерно за 7 дней до месячных',p:'Показывает, была ли овуляция. При цикле 28 дней - около 21 дня. Сданный в другой день, он почти ничего не скажет.',L:'Прогестерон (за 7 дней до месячных)'},
- {g:3,id:'sperm',ic:'male',m:1,t:'Спермограмма',thr:'ориентир ВОЗ: концентрация от 16 млн/мл, подвижность от 42%',p:'Базовый анализ для него. Эти цифры - ориентир, а не черта между «может» и «не может»: результат читают вместе с остальной картиной.',L:'Спермограмма'},
- {g:3,id:'tst',ic:'mol',m:1,t:'Тестостерон общий + ГСПГ',thr:'утром натощак · низкий - пересдать',p:'Снижение либидо, реже утренние эрекции, уходят мышцы. Низкий результат подтверждают повторным анализом. Тестостерон извне подавляет собственную выработку - при планировании его не начинают «для энергии».',L:'Тестостерон общий + ГСПГ'}];
-const byId=Object.fromEntries(T.map(x=>[x.id,x]));
-let list=new Set(store.get('list',[]).filter(id=>byId[id]));
-const addBtn=id=>'<button class="cp" type="button" data-add="'+id+'" aria-pressed="false">'+ICO('plus')+'<span>в список</span></button>';
-['#tg1','#tg2','#tg3'].forEach((sel,gi)=>{$(sel).innerHTML=T.filter(x=>x.g===gi+1).map(x=>
- '<div class="acc" id="acc-'+x.id+'"><button class="acc-h" type="button" aria-expanded="false" aria-controls="b-'+x.id+'"><span class="ti">'+ICO(x.ic)+'</span><span class="tx"><b>'+x.t+(x.w?' <span class="bn">для неё</span>':x.m?' <span class="bn">для него</span>':'')+'</b><small>'+x.thr+'</small></span><span class="pm" aria-hidden="true">+</span></button><div class="acc-b" id="b-'+x.id+'"><p>'+x.p+'</p>'+addBtn(x.id)+'</div></div>').join('')});
-$$('.acc-h').forEach(h=>h.onclick=()=>{const c=h.parentElement,o=!c.classList.contains('open');c.classList.toggle('open',o);h.setAttribute('aria-expanded',o);h.querySelector('.pm').textContent=o?'−':'+';if(o)track('test_open',{id:c.id})});
-function toggleList(id){buzz();if(list.has(id)){list.delete(id);toast('Убрано из списка')}else{list.add(id);toast('Добавлено в список ✓');track('list_add',{id})}store.set('list',[...list]);syncList();onScroll()}
-function syncList(){ $$('[data-add]').forEach(b=>{const on=list.has(b.dataset.add);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'в списке':'в список';b.querySelector('use').setAttribute('href',on?'#i-check':'#i-plus')});
-  $('#fabn').textContent=list.size;$('#fab').classList.toggle('on',list.size>0);$('#fab').setAttribute('aria-label','Открыть мой список анализов ('+list.size+')');if(sheetMode==='list')openList() }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-add],[data-rm]');if(b)toggleList(b.dataset.add||b.dataset.rm)});
-
-// SHEET
-let sheetMode=null,lastFocus=null;
-function openSheet(title,html,mode){lastFocus=document.activeElement;sheetMode=mode;$('#shTitle').textContent=title;$('#shBody').innerHTML=html;$('#sheet').scrollTop=0;$('#scrim').classList.add('on');$('#sheet').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>$('#shClose').focus(),50)}
-function closeSheet(){sheetMode=null;$('#scrim').classList.remove('on');$('#sheet').classList.remove('on');document.body.style.overflow='';$$('.gpin.on').forEach(p=>p.classList.remove('on'));$$('#gi .sel').forEach(g=>g.classList.remove('sel'));lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})}
-$('#scrim').onclick=closeSheet;$('#shClose').onclick=closeSheet;addEventListener('keydown',e=>{if(e.key==='Escape'&&sheetMode)closeSheet()});
-// swipe down to close
-(()=>{let y0=null;const s=$('#sheet');s.addEventListener('touchstart',e=>{if(s.scrollTop<=0)y0=e.touches[0].clientY},{passive:true});s.addEventListener('touchmove',e=>{if(y0==null)return;const dy=e.touches[0].clientY-y0;if(dy>0)s.style.transform='translateY('+dy+'px)'},{passive:true});s.addEventListener('touchend',e=>{if(y0==null)return;const dy=e.changedTouches[0].clientY-y0;s.style.transform='';y0=null;if(dy>90)closeSheet()})})();
-
-// MAP
-const Z=[{t:'Гипофиз',s:[['Цикл сбился, овуляция нерегулярная (она)','prl'],['Управляет яичниками (она)','lh']]},{t:'Щитовидная и железо',s:[['Мёрзнете, устаёте, вес растёт','thy'],['Усталость и выпадение волос','fer']]},{t:'Поджелудочная',s:[['Вес растёт, тянет на сладкое','homa']]},{t:'Половые железы',s:[['Нерегулярный цикл (она)','lh'],['Была ли овуляция (она)','prog'],['Базовый анализ (он)','sperm'],['Ниже либидо, уходят мышцы (он)','tst']]}];
-function openZone(i){buzz();const z=Z[i];track('map_zone',{z:i});
- openSheet((i+1)+' · '+z.t, z.s.map(([sym,id])=>'<div class="sym"><i></i><span>'+sym+'</span></div><div class="trow"><b>'+byId[id].t+'</b>'+addBtn(id)+'</div>').join('')+
- '<a class="btn" href="'+FORM+'" target="_blank" rel="noopener noreferrer" data-ev="map_form">Разобрать мой случай</a><button class="btn ghost" type="button" data-goto="tests" data-close>Все анализы</button>','zone');
- $$('.gpin').forEach(p=>p.classList.toggle('on',+p.dataset.z===i));$$('#gi [data-o]').forEach(g=>g.classList.toggle('sel',+g.dataset.o===i));syncList()}
-$$('[data-z]').forEach(el=>el.addEventListener('click',()=>openZone(+el.dataset.z)));
-document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(e.target.closest('[data-close]'))closeSheet();if(g){const t=document.getElementById(g.dataset.goto);if(t){if(t.tagName==='DETAILS')t.open=true;t.scrollIntoView()}}});
-
-// MY LIST
-const listText=()=>'Мой список анализов (подготовка к беременности):\n'+[...list].map((id,i)=>(i+1)+'. '+byId[id].L).join('\n')+'\n\nСдавать утром, натощак, в спокойном состоянии. Ей - в нужный день цикла.\nИз гида Шынгыса Садыка @shynggys_health';
-function openList(){const html=list.size?'<ol class="mlist">'+[...list].map(id=>'<li><span>'+byId[id].L+'</span><button type="button" data-rm="'+id+'" aria-label="Убрать из списка">'+ICO('x')+'</button></li>').join('')+'</ol><div class="row2"><button class="btn ghost" id="cpy" type="button">'+ICO('copy')+'Скопировать</button><button class="btn" id="shr" type="button">'+ICO('share')+'Отправить</button></div><p class="sm">Хотите, чтобы список подобрали именно под вас?</p><a class="btn ghost" href="'+FORM+'" target="_blank" rel="noopener noreferrer" data-ev="list_form">Заполнить анкету</a>':'<p class="empty">Список пуст. Добавляйте анализы кнопкой «+ в список».</p>';
- if(sheetMode==='list'){$('#shBody').innerHTML=html;$('#shTitle').textContent='Мой список анализов ('+list.size+')'}else openSheet('Мой список анализов ('+list.size+')',html,'list');
- const c=$('#cpy'),s=$('#shr');
- c&&(c.onclick=async()=>{try{await navigator.clipboard.writeText(listText());toast('Скопировано ✓')}catch(_){prompt('Скопируйте список:',listText())}track('list_copy')});
- s&&(s.onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Мой список анализов',text:listText()})}catch(_){}}else location.href='https://wa.me/?text='+encodeURIComponent(listText());track('list_share')});}
-$('#fab').onclick=()=>{buzz();openList();track('list_open')};
-syncList();initQuiz();onScroll();
-
-// WHEN TO TEST
-const W={thy:'ТТГ и Т4 - утром, в любой день цикла. Если пьёте биотин, предупредите лабораторию.',prl:'Пролактин - утром, после спокойного сна, без стресса и тренировки накануне.',lh:'ЛГ, ФСГ и эстрадиол - на <span class="nw">2-5</span> день цикла (1-й день - начало месячных).',prog:'Прогестерон - примерно за 7 дней до месячных: при цикле 28 дней это около 21 дня.',sperm:'Спермограмма - после нескольких дней воздержания, точный срок назовёт лаборатория.',tst:'Тестостерон - утром, натощак. Низкий результат - пересдать ещё раз.'};
-$$('#when button').forEach(b=>b.onclick=()=>{buzz();$$('#when button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});$('#winfo').innerHTML='<i class="ok"></i>'+W[b.dataset.w];track('when',{t:b.dataset.w})});
-
-// hero background video: plays muted inline, no controls; skipped on Save-Data / reduced motion
-(()=>{const v=$('#heroVid');if(!v)return;const c=navigator.connection;if(reduce||(c&&(c.saveData||/2g/.test(c.effectiveType||''))))return;
- v.src='img/hero.mp4?v=4';v.muted=true;v.load();
- const go=()=>{const pr=v.play();pr&&pr.catch(()=>{})};v.addEventListener('canplay',go,{once:true});
- new IntersectionObserver(([e])=>{if(e.isIntersecting){v.paused&&go()}else v.pause()}).observe(v);})();
-document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
-// dark plan frame: photo is attached only when the frame approaches the viewport
-(()=>{const pc=$('#pc');if(!pc)return;const io=new IntersectionObserver(([e])=>{if(e.isIntersecting){pc.classList.add('bg');io.disconnect()}},{rootMargin:'800px 0px'});io.observe(pc)})();
-track('page_view');
+// signals: id, who, title, hint, tests
+const S=[
+ ['try',0,'Пробуем дольше 6 месяцев','Без контрацепции, регулярно - и пока без результата',['thy','fer','vitd','homa','lh','sperm']],
+ ['loss',0,'Была замершая беременность или выкидыш','Хотя бы один раз',['thy','fol','vitd','homa']],
+ ['tired',0,'Усталость не проходит даже после сна','Сил нет с утра, к обеду - ещё меньше',['fer','thy','vitd']],
+ ['cold',0,'Мёрзну, когда другим нормально','Холодные руки и ноги, хочется укутаться',['thy','fer']],
+ ['wt',0,'Вес заметно выше или ниже нормы','Или сильно менялся за последний год',['homa','thy']],
+ ['hair',0,'Волосы выпадают сильнее обычного','Больше волос на расчёске и в душе',['fer','thy','vitd']],
+ ['cyc','w','Цикл нерегулярный или с задержками','Трудно предсказать, когда начнутся месячные',['lh','prog','prl','homa']],
+ ['acne','w','Акне или лишние волосы','Высыпания на подбородке, волосы на лице или животе',['homa','lh']],
+ ['belly','m','Живот растёт, мышцы уходят','Тренировки те же, а форма хуже',['tst','homa','sperm']],
+ ['lib','m','Желание близости снизилось','Утренние эрекции стали реже',['tst','sperm']]];
+let who='p';const on=new Set();let cur=[];
+const okG=g=>!g||who==='p'||g===who;
+const plural=n=>{const a=n%10,b=n%100;return a===1&&b!==11?'анализ':a>=2&&a<=4&&(b<10||b>=20)?'анализа':'анализов'};
+function drawSignals(){
+ $('#sigs').innerHTML=S.filter(s=>okG(s[1])).map(s=>{const tag=who==='p'&&s[1]?'<span class="tg">'+(s[1]==='w'?'у неё':'у него')+'</span><br>':'';
+  const title=s[0]==='loss'&&who==='m'?'У партнёрши была замершая беременность или выкидыш':s[2];
+  return '<label class="sg'+(on.has(s[0])?' on':'')+'"><input type="checkbox" value="'+s[0]+'"'+(on.has(s[0])?' checked':'')+'>'+CHECK+'<span>'+tag+'<b>'+title+'</b><small>'+s[3]+'</small></span></label>'}).join('');
+}
+function compute(){
+ const act=S.filter(s=>okG(s[1])&&on.has(s[0]));const why={};
+ act.forEach(s=>s[4].forEach(id=>{(why[id]=why[id]||[]).push(s[2])}));
+ const ids=new Set([...BASE,...Object.keys(why)]);
+ cur=ORDER.filter(id=>ids.has(id)&&okG(T[id].g));
+ const n=act.length,loss=on.has('loss'),trying=on.has('try');
+ $('#cnt').textContent=n?'Отмечено: '+n+'. Список ниже уже учитывает ваши ответы.':'Пока ничего не отмечено - ниже базовый список.';
+ $('#ln').textContent=cur.length;$('#lw').textContent=plural(cur.length);
+ $('#dn').textContent='Мой список · '+cur.length;
+ $('#sum').classList.toggle('care',loss);
+ $('#st').textContent=loss?'Сначала главное: в ранней потере чаще всего никто не виноват':trying?'Полгода и больше - повод проверить обоих':n>=3?'Совпало '+n+' - есть что проверить до зачатия':n?'Совпало немного - уже хорошо':'Базовый список до зачатия';
+ $('#sp').textContent=loss?'Около половины ранних потерь связаны со случайными хромосомными ошибками. При этом есть показатели, которые можно проверить и привести в порядок до следующей попытки - они в списке ниже.':trying?'Список ниже - это обмен веществ: то, что влияет на цикл, овуляцию и выработку спермы. Если пробуете уже год, а с 35 лет - полгода, параллельно идите к репродуктологу.':n>=3?'Усталость, вес, волосы и цикл часто имеют общую причину. Её проще найти и убрать до беременности, чем во время.':n?'К базовому списку добавлены анализы под ваши ответы - они отмечены.':'Его стоит сдать до зачатия, даже если жалоб нет - лучше обоим. Отметьте сигналы выше, и список дополнится.';
+ const open=new Set($$('#tests details[open]').map(d=>d.dataset.id));
+ $('#tests').innerHTML=cur.map(id=>{const x=T[id];
+  const b=(x.g?'<span class="bdg">'+(x.g==='w'?'для неё':'для него')+'</span>':'')+(why[id]?'<span class="bdg y">по вашим ответам</span>':'');
+  return '<details class="ac" data-id="'+id+'"'+(open.has(id)?' open':'')+'><summary><div class="hd"><h3>'+x.t+b+'</h3><p class="m">'+x.r+'</p></div>'+PLUS+'</summary><div class="bd2"><p>'+x.p+'</p><p><b>Когда сдавать.</b> '+x.w+'</p>'+(why[id]?'<p><b>Почему в списке.</b> '+[...new Set(why[id])].join('; ')+'.</p>':'')+'</div></details>'}).join('');
+}
+$('#sigs').addEventListener('change',e=>{const i=e.target;if(i.type!=='checkbox')return;i.checked?on.add(i.value):on.delete(i.value);i.closest('.sg').classList.toggle('on',i.checked);compute()});
+$('#who').addEventListener('change',e=>{who=e.target.value;drawSignals();compute();if(who!=='p')setSex(who)});
+// copy list
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2200)};
+$('#copy').addEventListener('click',async()=>{
+ const txt='Мой список анализов (подготовка к беременности):\n'+cur.map(id=>'- '+T[id].t+(T[id].g?(T[id].g==='w'?' (она)':' (он)'):'')+'. '+T[id].w).join('\n');
+ let ok=false;try{await navigator.clipboard.writeText(txt);ok=true}catch(e){try{const a=document.createElement('textarea');a.value=txt;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();ok=document.execCommand('copy');a.remove()}catch(_){}}
+ toast(ok?'Список скопирован':'Не получилось скопировать')});
+// body map
+const Z=[
+ {t:'Гипофиз',s:'управляет яичниками и яичками',w:{p:'Железа размером с горошину в основании мозга. Её гормоны запускают овуляцию. Высокий пролактин может сбивать цикл.',l:['prl','lh']},m:{p:'Железа размером с горошину в основании мозга. Её гормоны ЛГ и ФСГ запускают выработку тестостерона и спермы.',l:['tst']}},
+ {t:'Щитовидная железа',s:'усталость, зябкость, цикл',w:{p:'Лежит на передней поверхности шеи и задаёт темп обмена веществ. Её проверяют до зачатия, а не после.',l:['thy']},m:{p:'Лежит на передней поверхности шеи и задаёт темп обмена веществ. Её сбои дают усталость и набор веса.',l:['thy']}},
+ {t:'Поджелудочная железа',s:'вес, сахар, инсулин',w:{p:'Лежит за желудком и вырабатывает инсулин. Инсулинорезистентность часто стоит за набором веса, акне и нерегулярным циклом.',l:['homa']},m:{p:'Лежит за желудком и вырабатывает инсулин. Инсулинорезистентность часто стоит за животом и снижением тестостерона.',l:['homa']}},
+ {t:'Половые железы',s:'овуляция у неё, сперма у него',w:{p:'Яичники лежат в малом тазу по бокам от матки. В них созревает яйцеклетка и вырабатывается прогестерон.',l:['lh','prog']},m:{p:'В яичках вырабатываются сперма и тестостерон. Спермограмма - базовый анализ для него.',l:['sperm','tst']}}];
+let sex='w',zone=0;
+function drawZone(){
+ $('#zl').innerHTML=Z.map((z,i)=>'<button class="zb" type="button" data-z="'+i+'" aria-pressed="'+(i===zone)+'"><i>'+(i+1)+'</i><span><b>'+(i===3?(sex==='w'?'Яичники':'Яички'):z.t)+'</b><small>'+(i===3?(sex==='w'?'овуляция и прогестерон':'сперма и тестостерон'):z.s)+'</small></span></button>').join('');
+ const z=Z[zone],d=z[sex];
+ $('#zp').innerHTML='<h3>'+(zone===3?(sex==='w'?'Яичники':'Яички'):z.t)+'</h3><p>'+d.p+'</p><ul>'+d.l.map(id=>'<li><b>'+T[id].t+'</b><small>'+T[id].r+'</small></li>').join('')+'</ul>';
+ $$('#bd .org,#bd .pin').forEach(g=>g.classList.toggle('on',+g.dataset.z===zone));
+}
+function setSex(s){sex=s;$('#mapw').classList.toggle('gw',s==='w');$('#mapw').classList.toggle('gm',s==='m');$('#sx-'+s).checked=true;drawZone()}
+$('#mapw').addEventListener('change',e=>{if(e.target.name==='sx')setSex(e.target.value)});
+const pick=e=>{const g=e.target.closest('[data-z]');if(!g)return;zone=+g.dataset.z;drawZone()};
+$('#bd').addEventListener('click',pick);$('#zl').addEventListener('click',e=>{pick(e);const b=$('#zl [data-z="'+zone+'"]');b&&b.focus()});
+$$('#bd .pin').forEach(p=>{p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',Z[+p.dataset.z].t);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zone=+p.dataset.z;drawZone()}})});
+// one open answer at a time in the FAQ
+$$('details.q').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('details.q[open]').forEach(o=>o!==d&&(o.open=false))}));
+// dock: visible between the hero and the final block
+const dock=$('#dock'),hero=$('#top'),fin=$('.fin');
+if('IntersectionObserver' in window){
+ let h=true,f=false;const upd=()=>dock.classList.toggle('on',!h&&!f);
+ new IntersectionObserver(e=>{h=e[0].isIntersecting;upd()}).observe(hero);
+ new IntersectionObserver(e=>{f=e[0].isIntersecting;upd()}).observe(fin);
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ $$('.rv').forEach(el=>io.observe(el));
+}else{$$('.rv').forEach(el=>el.classList.add('in'))}
+drawSignals();compute();drawZone();
 })();
 </script>
-</body>
-</html>
+</body></html>
