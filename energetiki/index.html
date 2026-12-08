@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- security -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DeIf1ZQoaJN7XFVpriE5HrQn/U7dy1AqCda0ZF9oCkI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cjnXxPNx/Zb9ruklu19zkIl4wmTXaisn3tyrkPu+xIk='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="format-detection" content="telephone=no">
@@ -13,8 +13,8 @@
 <meta name="description" content="Калькулятор кофеина и сахара, самопроверка на 8 вопросов и список анализов, которые покажут, куда уходят силы.">
 <meta property="og:title" content="Энергетики и ваша усталость">
 <meta property="og:description" content="Посчитайте свой кофеин и сахар и узнайте, какую усталость прячет банка">
-<meta property="og:image" content="https://shynggyssadyk.github.io/energetiki/img/preview.jpg">
-<meta property="og:url" content="https://shynggyssadyk.github.io/energetiki/">
+<meta property="og:image" content="https://shynggyshealth.com/energetiki/img/preview.jpg">
+<meta property="og:url" content="https://shynggyshealth.com/energetiki/">
 <meta name="theme-color" content="#0F0D0B">
 <link rel="icon" href="img/logo.webp" type="image/webp">
 <link rel="preload" href="fonts/Geologica-cyrillic-189ca8.woff2" as="font" type="font/woff2" crossorigin>
@@ -1001,7 +1001,7 @@ function formURL(){const q=new URLSearchParams({usp:'pp_url'});q.append('entry.1
 document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&/forms\.gle\/igVPeinj4NKTAGSYA|1FAIpQLScBvTGayK1vKHuTumSd2vtiLf6al23PuO66CgHb1JDUvuRiRg/.test(a.href))a.href=formURL()},true);
 function updSum(){const t=tot(),L=[];if(t.mg)L.push(['Кофеин в день',t.mg+' мг']);if(t.su)L.push(['Сахар в день',t.su+' г']);if(quizN!=null)L.push(['Самопроверка',quizN+' из 8']);if(list.size)L.push(['Анализов в списке',list.size]);
   $('#mysum').hidden=!L.length;$('#mysumL').innerHTML=L.map(r=>'<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>').join('')}
-$('#shareGuide').onclick=async()=>{const u='https://shynggyssadyk.github.io/energetiki/',tx='Посчитай, сколько кофеина и сахара в твоём дне - и что прячет банка:';if(navigator.share){try{await navigator.share({title:'Энергетики и усталость',text:tx,url:u})}catch(_){}}else location.href='https://wa.me/?text='+encodeURIComponent(tx+' '+u)};
+$('#shareGuide').onclick=async()=>{const u='https://shynggyshealth.com/energetiki/',tx='Посчитай, сколько кофеина и сахара в твоём дне - и что прячет банка:';if(navigator.share){try{await navigator.share({title:'Энергетики и усталость',text:tx,url:u})}catch(_){}}else location.href='https://wa.me/?text='+encodeURIComponent(tx+' '+u)};
 window.__calc=1;updCalc();
 
 // hero background video: plays muted inline, no controls; skipped on Save-Data / reduced motion
