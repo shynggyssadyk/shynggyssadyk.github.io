@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ru"><head><meta charset="utf-8">
+<!-- security -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5vi+mSEZ62nRB3DEgfz10LNfO2JxlaEIKlzSGywolt4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- /security -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Выпускной ШМЗ 2026 · сертификаты</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0f1d3d">
@@ -101,14 +106,16 @@ h2{font-size:26px;font-weight:560;margin-top:44px;letter-spacing:-.3px}
  <button class="btn plain" id="mshare">или поделиться через меню</button>
  <p class="mh" id="mh">Шаг 1 - на iPhone выберите «Сохранить изображение» (или удерживайте картинку → «Сохранить в Фото»).<br>Шаг 2 откроет камеру сторис - смахните вверх и выберите картинку. Отметьте @shynggys_health</p></div></div>
 <script>
+(()=>{if(window.top!==window.self){try{window.top.location.replace(window.self.location.href)}catch(e){document.documentElement.style.display='none'}}})();
+
 (function(){
  var G=[{"id": "001", "name": "Бибинур Жанабил", "code": "SHMZ-2026-001"}, {"id": "002", "name": "Григорий Малаев", "code": "SHMZ-2026-002"}, {"id": "003", "name": "Наиль Гафаров", "code": "SHMZ-2026-003"}, {"id": "004", "name": "Валерий Бородаев", "code": "SHMZ-2026-004"}, {"id": "005", "name": "Ирина Антонова", "code": "SHMZ-2026-005"}, {"id": "006", "name": "Елена Котунова", "code": "SHMZ-2026-006"}, {"id": "007", "name": "Равиль Боясев", "code": "SHMZ-2026-007"}, {"id": "008", "name": "Эсмира Калита", "code": "SHMZ-2026-008"}, {"id": "009", "name": "Айгуль Ищанова", "code": "SHMZ-2026-009"}, {"id": "010", "name": "Бибигуль Ахметова", "code": "SHMZ-2026-010"}];
  var IGI='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1" fill="#fff"/></svg>';
  var grid=document.getElementById('grid'),q=document.getElementById('q'),empty=document.getElementById('empty');
  G.sort(function(x,y){return x.name.localeCompare(y.name,'ru')});
  G.forEach(function(g){var d=document.createElement('div');d.className='r';d.setAttribute('data-n',g.name.toLowerCase());
-  d.innerHTML='<a class="th" target="_blank" href="files/'+g.id+'.pdf?v=5"><img loading="lazy" src="files/'+g.id+'_cert.jpg?v=5" alt=""></a>'+
-  '<div><div class="nm"></div><div class="no">№ '+g.code.replace('SHMZ','ШМЗ')+'</div><a class="ver" target="_blank" href="../sert/?n='+g.code+'">проверить →</a></div>'+
+  d.innerHTML='<a class="th" target="_blank" rel="noopener noreferrer" href="files/'+g.id+'.pdf?v=5"><img loading="lazy" src="files/'+g.id+'_cert.jpg?v=5" alt=""></a>'+
+  '<div><div class="nm"></div><div class="no">№ '+g.code.replace('SHMZ','ШМЗ')+'</div><a class="ver" target="_blank" rel="noopener noreferrer" href="../sert/?n='+g.code+'">проверить →</a></div>'+
   '<div class="acts"><button class="btn ig" data-id="'+g.id+'">'+IGI+'В сторис</button><a class="btn sm" href="files/'+g.id+'.pdf?v=5" download="">PDF</a></div>';
   d.querySelector('.nm').textContent=g.name;
   d.querySelector('.btn.sm').setAttribute('download','Сертификат ШМЗ 2026 - '+g.name+'.pdf');
