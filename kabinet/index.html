@@ -71,9 +71,35 @@ em{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:450;
 .note{font-size:13.5px;color:var(--sm);margin-top:14px}
 .foot{padding:40px 0 60px;font-size:12.5px;color:var(--sm)}
 /* login */
-.login{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:40px 24px;max-width:440px;margin:0 auto}
-.login input{width:100%;height:56px;border-radius:12px;border:1px solid #DDD7CC;background:#fff;padding:0 16px;font:400 18px Geologica,sans-serif;color:var(--ink);margin-top:22px;outline:none}
-.login input:focus{border-color:var(--acc)}
+.login{position:fixed;inset:0;z-index:20;overflow-y:auto;background:#0B2430;color:#fff;isolation:isolate}
+.lbg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04)}
+.lov{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,32,44,.7),rgba(10,40,52,.55) 45%,rgba(6,22,34,.88)),radial-gradient(110% 75% at 50% 45%,transparent 35%,rgba(0,0,0,.55))}
+.lin{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:28px 22px 64px;max-width:440px;margin:0 auto}
+.login .lme{flex-direction:column;gap:0;text-align:center}
+.login .lme img{width:76px;height:76px;margin-bottom:16px;box-shadow:0 0 0 3px rgba(255,255,255,.9),0 0 0 9px rgba(127,214,206,.28),0 0 40px rgba(127,214,206,.45);transition:width .25s ease,height .25s ease,margin .25s ease}
+.login .lme b{font-size:17px;color:#fff;margin:0 auto}.login .lme span{font-size:10.5px;color:#9FD8D4;margin:4px auto 0}
+.lcard{margin-top:30px;background:rgba(12,30,44,.55);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.16);border-radius:22px;overflow:hidden}
+.lcov{position:relative;overflow:hidden;padding:22px 20px;background:linear-gradient(135deg,#1C8C94,#0F5560 60%,#0B3A4A)}
+.lcov::before,.lcov::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.18);right:-30px;top:-30px;width:150px;height:150px}.lcov::after{right:-60px;top:-60px;width:210px;height:210px;border-color:rgba(255,255,255,.1)}
+.login .kick{font-size:11px;letter-spacing:.14em;color:#9FD8D4}.lcov .kick{color:rgba(255,255,255,.8)}
+.lcov h1{position:relative;margin-top:10px;color:#fff;font-weight:600;font-size:clamp(30px,9.2vw,38px);line-height:1.02;letter-spacing:-.015em}
+.lcov h1 em{display:block;color:#fff;font-weight:400;font-size:1.1em;letter-spacing:0}
+.lz{padding:18px 20px 20px}
+.login input{width:100%;height:54px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);padding:0 16px;font:400 18px Geologica,sans-serif;color:#fff;margin-top:12px;outline:none}
+.login input::placeholder{color:rgba(255,255,255,.45)}
+.login input:focus{border-color:#9FD8D4;background:rgba(255,255,255,.12)}
+.login .btn{height:54px;font-size:17px;background:#1C8C94;margin-top:0}.login .btn:disabled{opacity:.6}
+.login .err{color:#FFC2AD;min-height:0;margin:8px 0}.login .err:empty{margin:5px 0}
+.login .sm{color:rgba(255,255,255,.7);font-size:13px;margin-top:14px;line-height:1.5}.login .sm a{color:#9FD8D4;text-decoration:underline;text-underline-offset:3px}
+.lft{position:fixed;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));text-align:center;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.42);pointer-events:none}
+@media(max-height:640px){.lft{display:none}.lin{padding-bottom:28px}}
+/* клавиатура открыта: всё лишнее сжимается, поле и кнопка остаются над клавиатурой */
+.login.kb .lin{justify-content:flex-start;padding-top:max(14px,env(safe-area-inset-top))}
+.login.kb .lme{flex-direction:row;gap:10px;align-self:center;text-align:left}.login.kb .lme img{width:36px;height:36px;margin:0;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+.login.kb .lme b,.login.kb .lme span{margin-left:0;margin-right:0}
+.login.kb .lcard{margin-top:14px}.login.kb .lcov{padding:12px 18px 13px}.login.kb .lcov .kick,.login.kb .lz .kick,.login.kb .lz .sm,.login.kb .lft{display:none}
+.login.kb .lcov h1{margin-top:0;font-size:22px;line-height:1.15}.login.kb .lcov h1 em{display:inline;font-size:1.08em}
+.login.kb .lz{padding:4px 18px 16px}
 .err{color:#b4472a;font-size:14px;margin-top:10px;min-height:20px}
 .hide{display:none!important}
 
@@ -118,14 +144,18 @@ em{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:450;
 </head>
 <body>
 <div id="login" class="login hide">
-  <div class="lk"><img src="/mg/avatar.png" alt=""><div><b>ШЫНГЫС САДЫК</b><span>МЕТАБОЛИЧЕСКОЕ ЗДОРОВЬЕ</span></div></div>
-  <span class="sl" style="margin-top:48px"><img src="/mg/mark.png" alt=""><span><i>ШКОЛА</i><b>МЕТАБОЛИЧЕСКОГО ЗДОРОВЬЯ</b></span></span>
-  <div class="kick" style="margin-top:14px">кабинет участника программы</div>
-  <h1 style="margin-top:6px">Метаболическая <em>грамотность</em></h1>
-  <p class="mut" style="margin-top:10px">Введите ваш личный код доступа. Его прислали вам в WhatsApp, он начинается с mg-. Можно вставить сообщение целиком.</p>
-  <form id="lf"><input id="pw" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="mg-xxxx-xxxxxxxx" aria-label="Личный код доступа">
-  <div class="err" id="err" role="status" aria-live="polite"></div><button class="btn full" style="margin-top:6px" type="submit">Войти</button></form>
-  <p class="sm" style="margin-top:16px">Не нашли код? <a href="https://wa.me/77073006756" target="_blank" rel="noopener noreferrer" style="color:var(--acc);text-decoration:underline">Напишите нам в WhatsApp</a></p>
+  <video class="lbg" muted loop playsinline preload="none" poster="/mg/login.jpg" aria-hidden="true" tabindex="-1"></video><div class="lov"></div>
+  <div class="lin">
+  <div class="lk lme"><img src="/mg/avatar.png" alt=""><div><b>ШЫНГЫС САДЫК</b><span>МЕТАБОЛИЧЕСКОЕ ЗДОРОВЬЕ</span></div></div>
+  <div class="lcard">
+   <div class="lcov"><div class="kick">программа</div><h1>Метаболическая <em>грамотность</em></h1></div>
+   <div class="lz"><div class="kick">кабинет участника</div>
+   <form id="lf"><input id="pw" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="mg-xxxx-xxxxxxxx" aria-label="Личный код доступа">
+   <div class="err" id="err" role="status" aria-live="polite"></div><button class="btn full" type="submit">Войти</button></form>
+   <p class="sm">Код пришёл вам в WhatsApp, он начинается с&nbsp;mg-. Можно вставить сообщение целиком. Не нашли? <a href="https://wa.me/77073006756" target="_blank" rel="noopener noreferrer">Напишите нам</a></p></div>
+  </div>
+  </div>
+  <div class="lft">Школа метаболического здоровья</div>
 </div>
 <div id="app" class="hide"></div>
 <script>
@@ -158,15 +188,22 @@ const RU='йцукенгшщзхъфывапролджэячсмитьбю', EN=
 const lay=s=>s.replace(/[а-яё]/g,c=>{const i=RU.indexOf(c);return i<0?c:EN[i]});
 const norm=s=>lay(s.normalize('NFKC').toLowerCase()).replace(/[^a-z0-9]/g,'');
 function cands(v){const out=[];const t=lay(v.normalize('NFKC').toLowerCase());(t.match(/mg[\s\-–—_]*[a-z0-9]{4}[\s\-–—_]*[a-z0-9]{8}/g)||[]).forEach(x=>out.push(x.replace(/[^a-z0-9]/g,'')));const n=norm(v);if(n.startsWith('mg'))out.push(n.slice(0,14));out.push(n);if(!n.startsWith('mg')&&n.length===12)out.push('mg'+n);return [...new Set(out)].filter(x=>x.length===14&&x.startsWith('mg')).slice(0,6)}
+function tcol(c){const m=document.querySelector('meta[name=theme-color]');if(m)m.content=c}
+function loginOff(){tcol('#E3F1EF');const v=document.querySelector('.lbg');if(v){v.pause();v.removeAttribute('src');v.load()}}
+function loginUI(){tcol('#0B2430');const L=$('#login'),v=L.querySelector('.lbg'),pw=$('#pw');
+ if(v&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)){v.src="/mg/login.mp4";const pl=()=>{const r=v.play();r&&r.catch&&r.catch(()=>{})};pl();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!L.classList.contains('hide'))pl()})}
+ const touch=window.matchMedia&&matchMedia('(pointer:coarse)').matches;let t;
+ pw.addEventListener('focus',()=>{if(!touch)return;clearTimeout(t);L.classList.add('kb');setTimeout(()=>{L.scrollTop=0;window.scrollTo(0,0)},60);setTimeout(()=>{L.scrollTop=0;window.scrollTo(0,0)},350)});
+ pw.addEventListener('blur',()=>{clearTimeout(t);t=setTimeout(()=>L.classList.remove('kb'),300)})}
 async function start(){
  if(!(window.crypto&&crypto.subtle&&window.indexedDB)){$('#login').classList.remove('hide');$('#err').textContent='Этот браузер слишком старый. Откройте кабинет в Safari или Chrome последней версии.';return}
  try{localStorage.removeItem('mg_key')}catch(e){}
  const saved=await kget();
  if(saved){try{DATA=await decryptData(saved);KEY=saved;return boot()}catch(e){await kdel()}}
- $('#login').classList.remove('hide');fitLock();
+ $('#login').classList.remove('hide');fitLock();loginUI();
  $('#pw').oninput=()=>{$('#err').textContent=''};
  $('#lf').onsubmit=async e=>{e.preventDefault();const btn=$('#lf button');btn.disabled=true;$('#err').textContent='Проверяем…';
-  for(const c of cands($('#pw').value)){try{const {key,prof}=await unlock(c);DATA=await decryptData(key);KEY=key;await kput(key);const keep=ME&&ME.custom?ME.n:null;ME={n:keep||prof.n,t:prof.t,u:prof.u,custom:!!keep};saveMe();$('#login').classList.add('hide');return boot()}catch(e){}}
+  for(const c of cands($('#pw').value)){try{const {key,prof}=await unlock(c);DATA=await decryptData(key);KEY=key;await kput(key);const keep=ME&&ME.custom?ME.n:null;ME={n:keep||prof.n,t:prof.t,u:prof.u,custom:!!keep};saveMe();$('#login').classList.add('hide');loginOff();return boot()}catch(e){}}
   btn.disabled=false;$('#err').textContent='Код не подошёл. Скопируйте его из сообщения целиком (он начинается с mg-) и вставьте ещё раз.'}
 }
 const LEC=()=>DATA.lectures.filter(l=>l.id[0]!=='B'), L=()=>DATA.lectures, lp=id=>(P[id]=P[id]||{ch:[],todo:[],done:false});
