@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ru"><head><meta charset="utf-8">
+<!-- security -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VsZcr+GQBFwcylsAgn+2exJqoOCzVd4RVP3sUC3wae0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- /security -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Проверка сертификата · Школа метаболического здоровья</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0f1d3d">
@@ -60,6 +65,8 @@ p{font-size:15px;color:var(--gray);line-height:1.5;margin-top:8px}
  <div class="bar"></div>
 </div>
 <script>
+(()=>{if(window.top!==window.self){try{window.top.location.replace(window.self.location.href)}catch(e){document.documentElement.style.display='none'}}})();
+
 (function(){
  function gw(el){var r=document.createRange();r.selectNodeContents(el);var w=r.getBoundingClientRect().width;return w-(parseFloat(getComputedStyle(el).letterSpacing)||0);}
  function fit(){document.querySelectorAll('.lock:not(.school) .fit').forEach(function(f){var a=f.querySelector('.a'),b=f.querySelector('.b'),t=gw(b),fs=18;
