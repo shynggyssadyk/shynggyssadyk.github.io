@@ -1,10 +1,12 @@
 (function(){
-var d=document,doc=d.getElementById('doc');
+var d=document,doc=d.getElementById('doc');d.documentElement.classList.add('js');var touch=('ontouchstart' in window)||navigator.maxTouchPoints>0;
 var lastW=0,zoomOK=!('CSS' in window)||CSS.supports('zoom','1');
-function fit(){var w=Math.min(d.documentElement.clientWidth,560);if(w===lastW)return;lastW=w;var z=w/1080;
- if(zoomOK){doc.style.zoom=z;}else{doc.style.transform='scale('+z+')';doc.style.transformOrigin='top center';d.body.style.height=(doc.offsetHeight*z+84)+'px';}
- doc.style.setProperty('--vh',Math.round(window.innerHeight/z)+'px');}
-fit();addEventListener('resize',fit);
+function fit(force){var cw=d.documentElement.clientWidth,w=Math.min(cw,560);if(w===lastW&&touch&&force!==true)return;lastW=w;var z=w/1080;
+ if(zoomOK){doc.style.zoom=z;}else{doc.style.zoom=1;doc.style.transform='scale('+z+')';doc.style.transformOrigin='top left';doc.style.marginLeft=Math.max(0,(cw-w)/2)+'px';doc.style.marginRight=-(1080-w)+'px';doc.style.marginBottom=-(doc.offsetHeight*(1-z))+'px';}
+ var vh=Math.round(window.innerHeight/z);
+ var ok=vh>=1740&&vh<=2700;doc.style.setProperty('--vh',ok?vh+'px':'0px');doc.style.setProperty('--pv',ok?vh+'px':'1990px');}
+fit();addEventListener('resize',fit);addEventListener('orientationchange',function(){setTimeout(function(){fit(true);},250);});
+if(!zoomOK){addEventListener('load',function(){fit(true);});if(d.fonts&&d.fonts.ready)d.fonts.ready.then(function(){fit(true);});}
 window.track=window.track||function(ev,data){try{if(window.ym&&window.YM_ID)ym(window.YM_ID,'reachGoal',ev,data);if(window.gtag)gtag('event',ev,data||{});}catch(e){}};
 d.addEventListener('click',function(e){var a=e.target.closest('[data-ev]');if(a)track(a.getAttribute('data-ev'));});
 // self-check
@@ -19,7 +21,7 @@ boxes.forEach(function(b){b.addEventListener('change',upd);});
 var end=Date.UTC(2026,11,31,18,59,59),left=Math.ceil((end-Date.now())/864e5),dy=d.getElementById('days'),bar=d.getElementById('bar');
 function pl(k){var a=k%10,b=k%100;return (a===1&&b!==11)?'день':(a>=2&&a<=4&&(b<12||b>14))?'дня':'дней';}
 if(left>0){if(dy)dy.textContent=left===1?'Последний день':'Осталось '+left+' '+pl(left);var bl=d.getElementById('bar-l2');if(bl){var sp=d.createElement('span');sp.className='dl';sp.textContent=left===1?' · последний день':' · ещё '+left+' '+pl(left);bl.appendChild(sp);}}
-else{if(bar)bar.remove();bar=null;if(dy)dy.textContent='Срок новогодней цены истёк 31 декабря';}
+else{d.documentElement.classList.add('expired');if(bar)bar.remove();bar=null;if(dy)dy.textContent='Срок новогодней цены истёк 31 декабря';}
 // reveal + sticky bar
 if('IntersectionObserver' in window){
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.25});

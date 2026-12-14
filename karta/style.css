@@ -79,7 +79,7 @@ html{background:#0B1220;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:#0B1220;margin:0;padding-bottom:84px;overflow-x:hidden}
 #doc{width:1080px;margin:0 auto;zoom:.36;overflow:hidden}
 .page{height:auto;overflow:hidden;padding:84px 0 92px;page-break-after:auto}
-.page.cover{height:auto;min-height:var(--vh,1900px);padding:58px 72px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.page.cover{height:auto;min-height:var(--vh,1900px);padding:58px 72px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
 .cv-top{display:flex;justify-content:space-between;align-items:flex-start;min-height:262px}
 .cvlogo{position:static!important}
 .orn{display:flex;flex-direction:column;align-items:center;margin:-58px -30px 0 0}
@@ -89,8 +89,8 @@ body{background:#0B1220;margin:0;padding-bottom:84px;overflow-x:hidden}
 .cvp2{border:3px solid #6B88AE;color:#D5DFEC;font-weight:600;margin-top:14px}
 .cvh{font-weight:800;font-size:112px;line-height:1.06;letter-spacing:-2px;margin-top:34px}
 .cv-ph{text-align:center}
-.cv-ph img{width:clamp(270px,calc(var(--vh,1960px) - 1510px),460px);height:auto;aspect-ratio:1;border-radius:50%;border:6px solid #9FD3FF;display:block;margin:0 auto}
-.scrollhint{display:block;text-align:center;font-size:30px;font-weight:600;color:#9FD3FF;padding:40px 0 30px}
+.cv-ph img{width:clamp(170px,calc(var(--pv,1990px) - 1530px),460px);height:auto;aspect-ratio:1;border-radius:50%;border:6px solid #9FD3FF;display:block;margin:0 auto}
+.scrollhint{display:block;text-align:center;font-size:30px;font-weight:600;color:#9FD3FF;padding:46px 0 36px}
 .backl{display:block;text-align:center;margin-top:30px;padding:44px 28px;font-weight:700;font-size:30px;color:#00306C}
 .sys .sec{padding-top:0}
 .col{position:static;margin:0 auto}
@@ -129,12 +129,12 @@ section{scroll-margin-top:0}
 #bar .l1 s{font-weight:500;font-size:12.5px;opacity:.85;margin-left:4px}
 #bar .l2{font-size:12.5px;line-height:1.2;margin-top:2px;color:#FFE9EC}
 #bar a>span:first-child{min-width:0}
-@media (max-width:345px){#bar .dl{display:none}#bar .l1 s{display:none}#bar .l1{font-size:14px}#bar .l2{font-size:12px}}
+@media (max-width:359px){#bar .dl{display:none}#bar .l1 s{display:none}#bar .l1{font-size:14px}#bar .l2{font-size:12px}}
 #bar .l2 s{text-decoration-color:#F4C95D}
 #bar .go{flex:none;background:#0F6B43;border:1.5px solid #F4C95D;border-radius:11px;padding:8px 9px;font-weight:800;font-size:13.5px;white-space:nowrap}
 /* readability on phone */
 .micro{font-size:31px}
-.cta .save small{font-size:22px}
+.cta .save small{font-size:25px;letter-spacing:.6px}
 .kick,.sec .k{font-size:26px!important;letter-spacing:4px}
 .scres .num small{font-size:26px}
 .mk .r{display:block}
@@ -153,15 +153,20 @@ section{scroll-margin-top:0}
  .cta svg{animation:nudge 2.8s ease-in-out infinite}
  .bulb{animation:tw 3.2s ease-in-out infinite}
  .bulb:nth-of-type(4n+1){animation-delay:.8s}.bulb:nth-of-type(4n+2){animation-delay:1.6s}.bulb:nth-of-type(4n+3){animation-delay:2.4s}
- .rv{opacity:0;transform:translateY(22px);transition:opacity .5s ease,transform .5s ease}
- .rv.in{opacity:1;transform:none}
- .strike{transform:scaleX(0);transform-origin:left;transition:transform .6s ease .25s}
- .in .strike,.strike.in{transform:none}
+ .js .rv{opacity:0;transform:translateY(22px);transition:opacity .5s ease,transform .5s ease}
+ .js .rv.in{opacity:1;transform:none}
+ .js .strike{transform:scaleX(0);transform-origin:left;transition:transform .6s ease .25s}
+ .js .in .strike,.js .strike.in{transform:none}
  .scres.hit .num{animation:pop .35s ease}
  .scrollhint{animation:hint 2.2s ease-in-out infinite}
  .swing{transform-origin:50% 0;animation:swing 3.2s ease-in-out .5s 1 both}
  .offerpg.in .oswing{transform-origin:880px 60px;transform-box:view-box;animation:swing 3.2s ease-in-out 1 both}
 }
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#bar{transition:none}}
+.expired body{padding-bottom:0}
+.expired #offer,.expired .orn,.expired .cta .t2,.expired .cta .save,.expired .micro,.expired .tocoffer{display:none}
+.sc,.backl,.tlink,.pdfl{min-height:150px}
+.backl,.tlink,.pdfl{display:flex!important;align-items:center;justify-content:center}
 @keyframes sheen{0%,62%{left:-40%}100%{left:130%}}
 @keyframes breath{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
