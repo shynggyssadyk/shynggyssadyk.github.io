@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- security -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qdVDxmNG7KRvaEtPxoKXmFB3+mcSO0/WV9k8TRQTe2Y='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qaeMuZusygjvKOaraoTEbkmFqv5J0cx//ro+dR55u9s='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="format-detection" content="telephone=no">
@@ -322,6 +322,15 @@ details p{color:var(--ink2);font-size:17px}
 .pc li .st svg.ic{opacity:1;stroke:#7FE9F1;width:14px;height:14px}
 .pc .pq{margin-top:16px;border-left:2px solid #7FE9F1;padding-left:12px;color:#fff}
 
+.promo{margin:22px 0;padding:22px 20px;border-radius:var(--r);background:#004A94;color:#fff;text-align:left}
+.promo .pr-k{font-size:18px;line-height:1.35;font-weight:600;color:#fff}
+.promo .pr-p{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;margin:12px 0 2px}
+.promo .pr-p s{font-size:26px;color:#CFE0F2;white-space:nowrap}
+.promo .pr-p b{font-size:38px;line-height:1.15;font-weight:600;color:#fff;white-space:nowrap}
+.promo .pr-d{font-size:16px;font-weight:600;color:var(--cta);margin-bottom:12px}
+.promo p{font-size:17px;line-height:1.5;margin:0;color:#fff}
+.promo p.sm{margin-top:10px;font-size:15px;color:#DCE8F5}
+
 /* ===== Seats + booking (§2.17, §2.18) ===== */
 .seats{margin-top:44px}
 .seats .facts b{font-size:34px}
@@ -505,7 +514,7 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 </svg>
 
 <nav class="nav" id="nav" aria-label="Разделы" hidden>
-  <div class="in"><div class="chips" id="chips"><a href="#quiz"><span>Тест</span></a><a href="#why"><span>Почему</span></a><a href="#map"><span>Анализы</span></a><a href="#today"><span>Бланк</span></a><a href="#invite"><span>Чек⁠-⁠ап</span></a></div><span class="lbl" id="pTxt" aria-label="Раздел 1 из 5 · осталось ~6 мин">1 из 5 · ~6 мин</span></div>
+  <div class="in"><div class="chips" id="chips"><a href="#quiz"><span>Тест</span></a><a href="#why"><span>Почему</span></a><a href="#map"><span>Анализы</span></a><a href="#today"><span>Бланк</span></a><a href="#invite"><span>Диагностика</span></a></div><span class="lbl" id="pTxt" aria-label="Раздел 1 из 5 · осталось ~6 мин">1 из 5 · ~6 мин</span></div>
   <div class="rbar" aria-hidden="true"><i id="pbar"></i></div>
 </nav>
 
@@ -552,7 +561,14 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
       <p id="rtext"></p>
       <div id="rmatched"></div>
       <div id="rrec"></div>
-      <a class="btn" id="rcta" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="quiz_form">Разобрать мой случай</a>
+      <div class="promo js-ny" hidden>
+    <div class="pr-k">Трёхэтапная метаболическая диагностика</div>
+    <div class="pr-p"><s>100 000 ₸</s><b>50 000 ₸</b></div>
+    <div class="pr-d">до 31 декабря, вы экономите 50 000 ₸</div>
+    <p>Личный список анализов, консультация в Zoom 60-90 минут и протокол на 20+ страниц.</p>
+    <p class="sm">Мест всего 10. Пройти можно до февраля 2027 года. Анализы оплачиваются отдельно, в удобной вам лаборатории.</p>
+  </div>
+  <a class="btn" id="rcta" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="quiz_form">Записаться на диагностику</a>
       <small class="cta-note">Короткая анкета. Менеджер ответит в WhatsApp и подберёт формат.</small>
       <button class="lnk" id="qagain" type="button">Пройти заново</button>
     </div>
@@ -655,7 +671,7 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 </div></div></section>
 
 <section id="invite"><div class="w">
-  <div class="k">Шаг 5 из 5 · чек⁠-⁠ап</div>
+  <div class="k">Шаг 5 из 5 · диагностика</div>
   <h2>Разберём&nbsp;ваши анализы и вашу <em class="s">усталость</em></h2>
   <p class="lead">Один и тот же ферритин 25 значит разное: при обильных месячных, при хеликобактере и у вегетарианки - это три разных плана.</p>
 
@@ -668,7 +684,7 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
     <p class="note2">Результат индивидуален и зависит от исходных данных.</p>
   </div>
 
-  <div class="k sub-k">Что даёт чек⁠-⁠ап</div>
+  <div class="k sub-k">Что даёт диагностика</div>
   <ul class="pl">
     <li><span class="ti"><svg class="ic"><use href="#i-list"/></svg></span><span class="tx"><b>Свой список анализов</b></span></li>
     <li><span class="ti"><svg class="ic"><use href="#i-store"/></svg></span><span class="tx"><b>Что на самом деле с вашим запасом железа</b></span></li>
@@ -678,7 +694,7 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 
 </div>
 <div class="band alt"><div class="w">
-  <div class="k sub-k">Трёхэтапный метаболический чек⁠-⁠ап</div>
+  <div class="k sub-k">Трёхэтапная метаболическая диагностика</div>
   <h3 class="h3b">От анкеты до личного <em class="s">плана</em></h3>
   <p class="sm" style="margin-top:6px">Zoom 1:1 · <span class="nw">60-90</span> минут</p>
   <ol class="tl">
@@ -698,21 +714,28 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
       <li><span class="st"><svg class="ic"><use href="#i-check"/></svg></span><span><b>Чёткий план на <span class="nw">8-12</span> недель</b>&nbsp;- день за днём</span></li>
       <li><span class="st"><svg class="ic"><use href="#i-check"/></svg></span><span><b>Вы идёте к своей цели</b> по курсу, а не наугад</span></li>
     </ul>
-    <p class="pq">Это и есть главное, ради чего приходят на чек⁠-⁠ап.</p>
+    <p class="pq">Это и есть главное, ради чего приходят на диагностику.</p>
   </div>
-  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="plan_form">Записаться на чек⁠-⁠ап</a></div>
+  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="plan_form">Записаться на диагностику</a></div>
 </div></div>
 <div class="w">
 
+  <div class="promo js-ny" hidden>
+    <div class="pr-k">Трёхэтапная метаболическая диагностика</div>
+    <div class="pr-p"><s>100 000 ₸</s><b>50 000 ₸</b></div>
+    <div class="pr-d">до 31 декабря, вы экономите 50 000 ₸</div>
+    <p>Личный список анализов, консультация в Zoom 60-90 минут и протокол на 20+ страниц.</p>
+    <p class="sm">Мест всего 10. Пройти можно до февраля 2027 года. Анализы оплачиваются отдельно, в удобной вам лаборатории.</p>
+  </div>
   <div class="seats" id="ny">
     <div class="k">До Нового года</div>
-    <div class="facts"><div><b id="cdD">--</b>дней до Нового года</div><div><b id="seats">12</b>мест на чек⁠-⁠ап</div></div>
+    <div class="facts"><div><b id="cdD">--</b>дней до Нового года</div><div><b id="seats">10</b>мест на диагностику</div></div>
     <p class="sm">Беру до 3 человек в неделю. Ферритин восполняется месяцами - начните до праздников.</p>
     <div class="book">
       <div class="bk-h"><div><b>Запись на следующую неделю</b><small id="bkRange">--</small></div><span class="bn" id="bkBadge" hidden>Zoom</span></div>
       <div class="bk-days" id="bkDays"></div>
       <div class="bk-seats" id="bkSeats" hidden><div class="bk-s"><i></i><span>Место 1</span></div><div class="bk-s"><i></i><span>Место 2</span></div><div class="bk-s"><i></i><span>Место 3</span></div></div>
-      <p class="bk-note">До 3 чек⁠-⁠апов в неделю, Zoom <span class="nw">60-90</span> минут. Удобный день и время подберёт менеджер после анкеты.</p>
+      <p class="bk-note">До 3 диагностик в неделю, Zoom <span class="nw">60-90</span> минут. Удобный день и время подберёт менеджер после анкеты.</p>
     </div>
   </div>
 
@@ -727,12 +750,12 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
       <li><i>2</i><div><b>Объясню простым языком</b>Что значит каждая цифра и почему «норма» - не всегда норма.</div></li>
       <li><i>3</i><div><b>Только нужные анализы</b>Без лишних трат и «сдайте всё на всякий случай».</div></li>
       <li><i>4</i><div><b>План, который можно начать в тот же день</b>Питание и приём железа под ваши анализы, без жёстких диет.</div></li>
-      <li><i>5</i><div><b>Не оставлю одних после чек⁠-⁠апа</b><span class="nw">3-5</span> дней на связи, чтобы ответить на вопросы.</div></li>
+      <li><i>5</i><div><b>Не оставлю одних после диагностики</b><span class="nw">3-5</span> дней на связи, чтобы ответить на вопросы.</div></li>
     </ol>
     <p class="after">Первый шаг&nbsp;- <strong>короткая анкета на 2 минуты.</strong> Менеджер напишет в WhatsApp, ответит на вопросы и подберёт формат.</p>
-    <p>До Нового года&nbsp;- <strong>осталось <span class="js-seats">12</span> мест.</strong> Давайте начнём, пока они есть.</p>
+    <p class="js-ny" hidden>До 31 декабря диагностика стоит <strong>50 000 ₸ вместо 100 000 ₸.</strong> Мест всего <span class="js-seats">10</span>.</p>
   </div>
-  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="invite_form">Записаться на чек⁠-⁠ап</a><small>Короткая анкета, пара минут. Менеджер ответит в WhatsApp. Чек⁠-⁠ап платный, стоимость зависит от формата.</small></div>
+  <div class="cta"><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="invite_form">Записаться на диагностику</a><small>Короткая анкета, пара минут. Менеджер ответит в WhatsApp. Диагностика платная, <span class="js-old">стоимость зависит от формата.</span><span class="js-ny" hidden>до 31 декабря 50 000 ₸ вместо 100 000 ₸.</span></small></div>
 </div></section>
 
 <section id="sources" class="alt"><div class="w">
@@ -760,7 +783,7 @@ img,video{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none}
 </div></section>
 </main>
 
-<div class="bar" id="sticky"><div class="in"><button class="fab" id="fab" type="button" aria-label="Открыть мой список анализов"><svg class="ic"><use href="#i-list"/></svg><b id="fabn">0</b></button><div class="bi" id="stickyT"><b>Чек⁠-⁠ап</b><span>12 мест до Нового года</span></div><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="sticky_form">Записаться</a></div></div>
+<div class="bar" id="sticky"><div class="in"><button class="fab" id="fab" type="button" aria-label="Открыть мой список анализов"><svg class="ic"><use href="#i-list"/></svg><b id="fabn">0</b></button><div class="bi" id="stickyT"><b>Диагностика</b><span>Короткая анкета</span></div><a class="btn" href="https://forms.gle/igVPeinj4NKTAGSYA" target="_blank" rel="noopener noreferrer" data-ev="sticky_form">Записаться</a></div></div>
 
 <div class="scrim" id="scrim"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
@@ -862,9 +885,9 @@ function showRes(){ const n=ans.filter(Boolean).length;$('#qbar').style.width='1
   const rec=[...new Set(Q.flatMap((q,i)=>ans[i]?q[2]:[]))];
   $('#rrec').innerHTML=rec.length?'<div class="rec"><div class="k">Анализы под ваши ответы</div><ol class="steps">'+rec.map((id,i)=>'<li><i>'+(i+1)+'</i><span>'+byId[id].t+'</span></li>').join('')+'</ol><button class="btn ghost" id="addAll" type="button">'+ICO('plus')+'Добавить все в мой список</button></div>':'';
   const aa=$('#addAll');aa&&(aa.onclick=()=>{buzz();rec.forEach(id=>list.add(id));store.set('list',[...list]);syncList();onScroll();toast('Добавлено: '+rec.length+' ✓');track('list_add_all',{n:rec.length})});
-  const cta=$('#rcta');cta.className='btn'+(hi?'':' ghost');cta.textContent=hi?'Разобрать мой случай':'Задать вопрос через анкету';
+  const cta=$('#rcta');cta.className='btn'+(hi?'':' ghost');cta.textContent=hi?'Записаться на диагностику':'Задать вопрос через анкету';
   track(hi?'quiz_3plus':'quiz_low',{n,g:G});updSticky(n);onScroll(); }
-function updSticky(n){ $('#stickyT').innerHTML= n==null?'<b>Чек⁠-⁠ап</b><span>'+seatsTxt()+' до Нового года</span>': n>=3?'<b>Совпало '+n+' из 10</b><span>Разберём? · '+seatsTxt()+'</span>':'<b>Есть вопросы?</b><span>Ответим в WhatsApp</span>'; }
+function updSticky(n){ $('#stickyT').innerHTML= n==null?(nyLeftMs()>0?'<b>Диагностика 50 000 ₸</b><span>до 31 декабря</span>':'<b>Диагностика</b><span>Короткая анкета</span>'): n>=3?'<b>Совпало '+n+' из 10</b><span>'+(nyLeftMs()>0?'50 000 ₸ до 31 декабря':'Короткая анкета')+'</span>':'<b>Есть вопросы?</b><span>Ответим в WhatsApp</span>'; }
 const initQuiz=()=>{renderG()};
 
 // TESTS data
@@ -900,7 +923,7 @@ $('#scrim').onclick=closeSheet;$('#shClose').onclick=closeSheet;addEventListener
 const Z=[{t:'Желудок',s:[['Изжога, тяжесть, железо не растёт на таблетках','hp'],['Годами пьёте омепразол - страдает и B12','b12']]},{t:'Кишечник',s:[['Здесь железо всасывается - при целиакии это место повреждено','cel'],['Вздутие, жидкий стул, железо «не держится»','cel']]},{t:'Кровь',s:[['Одышка, сердцебиение, бледность','cbc'],['Хватает ли железа на доставку','tsat'],['Похожая усталость при нехватке B12','b12']]},{t:'Склад железа',s:[['Усталость при «нормальном» гемоглобине','fer'],['Простуда или воспаление завышают ферритин','crp']]},{t:'Потери',s:[['Обильные месячные, роды, кормление','fer'],['Донорство, тренировки на выносливость','cbc']]}];
 function openZone(i){buzz();const z=Z[i];track('map_zone',{z:i});
  openSheet((i+1)+' · '+z.t, z.s.map(([sym,id])=>'<div class="sym"><i></i><span>'+sym+'</span></div><div class="trow"><b>'+byId[id].t+'</b>'+addBtn(id)+'</div>').join('')+
- '<a class="btn" href="'+FORM+'" target="_blank" rel="noopener noreferrer" data-ev="map_form">Разобрать мой случай</a><button class="btn ghost" type="button" data-goto="tests" data-close>Все анализы</button>','zone');
+ '<a class="btn" href="'+FORM+'" target="_blank" rel="noopener noreferrer" data-ev="map_form">Записаться на диагностику</a><button class="btn ghost" type="button" data-goto="tests" data-close>Все анализы</button>','zone');
  $$('.gpin').forEach(p=>p.classList.toggle('on',+p.dataset.z===i));$$('#gi [data-o]').forEach(g=>g.classList.toggle('sel',+g.dataset.o===i));syncList()}
 $$('[data-z]').forEach(el=>el.addEventListener('click',()=>openZone(+el.dataset.z)));
 document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(e.target.closest('[data-close]'))closeSheet();if(g){const t=document.getElementById(g.dataset.goto);if(t){if(t.tagName==='DETAILS')t.open=true;t.scrollIntoView()}}});
@@ -966,8 +989,9 @@ $('#blTry').onclick=()=>{buzz();[['#bkFer','<8'],['#bkCrp',''],['#tsFe','9,4'],[
 document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
 // seats + days to New Year (Almaty, UTC+5)
 function nyLeftMs(){return Date.UTC(2026,11,31,19,0,0)-Date.now()}
-function seatsLeft(){return 12} // set by Shynggys 15.11.2026
+function seatsLeft(){return 10} // New Year offer, 10 places
 function seatsTxt(){return seatsLeft()+' мест'}
+if(nyLeftMs()>0){$$('.js-ny').forEach(e=>e.hidden=false);$$('.js-old').forEach(e=>e.hidden=true)}
 (()=>{const ny=$('#ny');if(!ny)return;if(nyLeftMs()<=0){ny.style.display='none';return}
  $('#seats').textContent=seatsLeft();$$('.js-seats').forEach(e=>e.textContent=seatsLeft());updSticky(null);
  const tick=()=>{$('#cdD').textContent=Math.floor(Math.max(0,nyLeftMs())/864e5)};tick();setInterval(tick,6e4);
